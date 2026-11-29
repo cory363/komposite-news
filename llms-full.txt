@@ -285,6 +285,255 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# MiCA Crypto-Asset Service Providers by EU Country: 415 Firms on ESMA's Register, Five Months After the Transition Ended
+
+URL: https://kompositenews.com/crypto/mica-casp-register-by-country-november-2026/
+Section: Crypto
+By: Komposite News Staff
+Published: 2026-11-28T22:00:00Z
+Updated: 2026-11-28T22:00:00Z
+
+ESMA's MiCA register lists 415 crypto-asset service providers in 28 countries as of 24 Nov 2026. Germany 135, mostly bank notices. France leads new licences. None in Poland.
+
+The European Securities and Markets Authority's register of firms allowed to offer crypto services under MiCA, the EU's Markets in Crypto-Assets Regulation, now holds 415 entries from 28 countries, and its most recent update is dated 24 November 2026. Germany accounts for 135 of them, but 127 of those are banks and brokers that used MiCA's notification route rather than applying for a crypto licence. Counting only full licences, France leads with 30, followed by the Netherlands with 23 and Malta and Cyprus with 20 each. No firm lists Poland or Romania as its home country.
+The count is Komposite's, from every row of ESMA's register file. The register matters more now than it did a year ago. Every national transition period under Article 143 of MiCA has ended, the last on 1 July 2026, so a firm offering crypto services to EU clients should now appear on it. ESMA publishes the file weekly, and it can lag decisions already taken by national regulators.
+How many crypto firms hold a MiCA licence in each EU country
+MiCA offers two routes. A firm with no other EU financial licence must apply for authorisation under Article 63. A bank, investment firm, e-money institution or other already regulated firm can instead notify its regulator. Article 60 lets a credit institution provide crypto services if it notifies its home regulator at least 40 working days before it starts. ESMA added a column in October that records which route each entry used, according to its description of the register fields.
+Komposite's count of every row in ESMA's interim register of crypto-asset service providers, whose most recent entry update is dated 24 November 2026. "Basis not stated" means the national regulator left ESMA's new legal-basis field blank. The transition column is each country's grandfathering period from 30 December 2024, from ESMA's list. Every period has now ended. ESMA noted that some periods were regulators' expectations when it compiled the list.Home countryEntriesArticle 63 licenceArticle 60 noticeBothBasis not statedTransition allowed
+Germany135812712 months
+France36276318 months
+Netherlands302376 months
+Cyprus26156518 months
+Malta2420418 months
+Spain1811718 months
+Austria131312 months
+Luxembourg131318 months
+Czechia1211118 months
+Ireland121212 months
+Latvia12126 months
+Liechtenstein126618 months
+Italy101018 months
+Denmark7718 months
+Lithuania74312 months
+Slovakia76112 months
+Croatia6618 months
+Norway6612 months
+Bulgaria54118 months
+Finland556 months
+Slovenia5326 months
+Greece43118 months
+Estonia3318 months
+Belgium2218 months
+Portugal21118 months
+Hungary116 months
+Iceland1118 months
+Sweden119 months
+Poland06 months
+Romania018 months
+Total415156173878
+Twelve regulators had not filled in the new column by 24 November. They include Luxembourg's, whose 13 entries include Coinbase, and Ireland's, whose 12 include two Kraken companies. The 156 entries marked as Article 63 licences are therefore a floor, not a total.
+Why Germany's count is mostly banks
+Of Germany's 135 entries, 127 are Article 60 notices. At least 81 belong to cooperative or savings banks, going by names such as Volksbank, Raiffeisenbank, VR-Bank and Sparkasse. They sit beside larger notifiers including Commerzbank, DekaBank, DZ Bank, N26, Trade Republic and, since 12 October, Deutsche Bank. Only eight German entries are Article 63 licences, among them Boerse Stuttgart Digital Custody, BitGo Europe and Bitpanda's asset management arm.
+Analysis: Germany's lead says more about its banking structure than about crypto. Germany has hundreds of small cooperative and savings banks, and each one that wants to offer crypto trading to its own customers files its own notice. Two of them, Raiffeisenbank Landshuter Land and VR-Bank Passau, carry dates of 3 and 7 December, so the German total will keep rising without a single new crypto company.
+Where the big exchanges got their licences
+The largest exchanges spread across five regulators. Malta licensed OKX, Crypto.com's European entity and Gemini. Austria licensed Bitpanda, Bybit and KuCoin. Coinbase chose Luxembourg, Kraken Ireland and Robinhood Lithuania. Circle's French e-money company used the Article 60 route in April 2026.
+Selected entries from ESMA's register file, in date order. Binance, Bitget and MEXC have no entry under those names.Firm on the registerHome regulator's countryDateBasis
+MoonPay EuropeNetherlands30 Dec 2024Article 63
+OKX EuropeMalta27 Jan 2025Article 63
+Foris DAX MT (Crypto.com)Malta27 Jan 2025Article 63
+BitpandaAustria9 Apr 2025Article 63
+Bybit EUAustria28 May 2025Article 63
+Robinhood EuropeLithuania29 May 2025Article 63
+Coinbase LuxembourgLuxembourg20 Jun 2025Not stated
+Payward Europe Solutions (Kraken)Ireland25 Jun 2025Not stated
+BitvavoNetherlands26 Jun 2025Article 63
+Gemini Intergalactic EUMalta21 Aug 2025Article 63
+Revolut Digital Assets (Europe)Cyprus20 Oct 2025Article 63
+KuCoin EU ExchangeAustria27 Nov 2025Article 63
+Circle Internet Financial EuropeFrance23 Apr 2026Article 60
+Ripple Payments EuropeLuxembourg29 Jun 2026Not stated
+Deutsche BankGermany12 Oct 2026Article 60
+Binance has no entry under its own name, and neither do Bitget or MEXC. MEXC Global does appear on ESMA's separate list of non-compliant entities, entered by the Dutch regulator, the AFM, which says it served Dutch clients without a MiCA licence.
+Most licensed firms passport widely. Of the 415 entries, 163 list 29 or more countries where they intend to serve clients, which is all or nearly all of the European Economic Area. Another 173 list a single country, and 115 of those are German entries serving their home market.
+When the licences were granted
+The register filled slowly and then all at once. June 2026, the last month before the final transition ended, produced 76 entries, more than any other month and more than the whole first half of 2025.
+Komposite's count by the authorisation or notification date ESMA gives for each entry in the register file. Two German entries carry December dates.Date on the register entryEntriesWhat was happening
+30 Dec 2024 to 30 Jun 202543First licences, while every country's transition was still running
+Jul to Dec 2025109Transitions ended in the six, nine and 12-month countries
+Jan to May 202667Only the 18-month countries were still in transition
+Jun 202676The last month before the 1 July 2026 cut-off
+Jul to Nov 2026117After every transition had ended
+Dated Dec 20262Two German cooperative banks with future start dates
+No date1
+Transition periods were short in some countries. ESMA's list shows six months in the Netherlands, Finland, Hungary, Latvia, Poland and Slovenia, nine in Sweden and 12 in Germany, Ireland, Austria, Lithuania, Slovakia and Norway. The other 17 countries took the full 18 months to 1 July 2026. ESMA warned in December 2024 that a firm licensed late in one country could face a gap of up to six months in another country whose transition had already closed.
+What the services on the register cover
+Custody and order execution are the most common permissions. By Komposite's keyword count, 242 entries list execution of orders for clients, 240 custody, 223 transfer services and 194 exchange of crypto-assets for money. Only 22 hold permission to operate a trading platform, the MiCA term for an exchange order book. They include OKX Europe, Bitvavo, Bitstamp Europe, a Kraken company in Ireland and Revolut's Cyprus unit. Coinbase Luxembourg's entry lists seven services, from custody to transfers, but not platform operation.
+Withdrawals are rare. Two entries carry a withdrawal date: Decubate in the Netherlands, which asked for its authorisation to be revoked in March 2026, and Stratos Europe in Cyprus, whose authorisation ended in April 2026. A third, Payhound in Malta, has its own name in the withdrawal-date field, an apparent data-entry error.
+Why Poland has no firms on the register
+Poland cut its transition to six months, but it has no MiCA authority able to grant a licence. Its president vetoed the crypto-assets bill that would have made the financial regulator, the KNF, the supervisor for a third time on 11 June 2026, Polskie Radio reported. The KNF had warned that Polish firms could lose the ability to obtain licences after 1 July. Polish clients can still be served by a firm licensed elsewhere in the EU and passported into Poland. Komposite found no Polish home-state entry in the 24 November file. Romania, which allowed the full 18 months, has none either.
+Firms national regulators say are operating without a licence
+ESMA also publishes a list of non-compliant entities, and it has grown since the transition ended. It holds 218 entries, 52 of them with decisions dated on or after 1 July 2026. Italy's CONSOB has filed 181 of the 218, mostly trading websites listed by name and web address. All 27 Lithuanian entries are companies, each listed with the crypto services the Bank of Lithuania says it provided, and every one carries a decision date after 1 July.
+Komposite's count of ESMA's list of non-compliant entities, updated to 23 November 2026. It holds firms that national regulators say offered crypto services without MiCA authorisation.Regulator that listed the firmsEntriesWith a decision dated 1 July 2026 or later
+CONSOB, Italy18123
+Bank of Lithuania2727
+FSMA, Belgium60
+Czech National Bank11
+Estonian Financial Supervision Authority11
+AFM, Netherlands10
+National Bank of Slovakia10
+Total21852
+Komposite reported in October that ESMA told national regulators licensed firms should stop offering non-compliant stablecoins, and that USDC became the EU's first significant e-money token. Both rules apply only to firms on the main register. Outside the EU, Britain is running its own process: Komposite reported that the FCA opened a five-month window for crypto applications on 30 September.
+How to check whether a crypto firm is licensed under MiCA
+Open ESMA's MiCA page and download the crypto-asset service provider file, CASPS.csv, from the interim register section.
+Search the legal entity name, not the brand. Kraken appears as Payward and Crypto.com as Foris DAX.
+Check the column of countries where the firm intends to provide services. A licence in Malta covers your country only if your country is in that list.
+Check the services column. A firm licensed for custody and transfers is not thereby licensed to run an exchange.
+Search the same name in NCASP.csv, the non-compliant list, and on your national regulator's warning page.
+Mistakes to avoid when reading ESMA's MiCA register
+The first is treating the country count as a measure of crypto activity. Germany's total is mostly bank notices, and Malta's 24 entries include several of the largest exchanges. The second is reading the Article 63 column as complete, because twelve regulators have not filled it in. The third is assuming the file is final. ESMA calls it an interim register and said on its MiCA page that the CSV files would be integrated into its IT systems in mid-2026. In late November they are still CSV files, updated weekly, and they carry entry dates as late as 7 December. The fourth is reading a missing name as a ban. A firm can serve EU clients through a group company with a different legal name, so check the LEI and the group before concluding that a brand has no licence.
+The next entries already in the file take effect on 3 and 7 December, both German cooperative banks. The bigger change to watch is a Polish law that would let the KNF license firms at home, which three vetoes have so far blocked.
+Checked 28 November 2026 against ESMA's CASPS.csv (updated to 24 November) and NCASP.csv (updated to 23 November), ESMA's register field descriptions, its list of grandfathering periods under Article 143(3), its December 2024 statement on transitional measures, the Article 60 text in ESMA's single rulebook and Polskie Radio's report of 11 June 2026. Country totals, legal-basis counts, the monthly timing and the service counts are Komposite's arithmetic from the register files.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
+# Ramp AI Index vs the Census Bureau Survey: Why One Puts U.S. Business AI Use at 56.8 Per Cent and the Other at 25 Per Cent
+
+URL: https://kompositenews.com/ai/ramp-ai-index-vs-census-btos-business-ai-adoption/
+Section: AI
+By: Komposite News Staff
+Published: 2026-11-28T21:30:00Z
+Updated: 2026-11-28T21:30:00Z
+
+Ramp's AI Index says 56.8% of businesses paid for AI in October 2026. The Census BTOS says 25.0%. How each measure works, and what the Super Intelligence rename did.
+
+The Ramp AI Index puts business AI adoption in the United States at 56.8 per cent for October 2026, while the Census Bureau's Business Trends and Outlook Survey puts it at 25.0 per cent for the two weeks to 1 November, and the gap comes mostly from who each one counts and what it counts as use. Ramp measures paid AI transactions among more than 85,000 of its own corporate card customers. The Census survey asks a national sample of U.S. businesses, most of them very small, whether they used the technology. Neither number is wrong, but they answer different questions.
+The two are moving in the same direction. Ramp's index rose 1.0 point in October and 13.3 points from a year earlier. The Census series has risen from 17.3 per cent in the first fortnight measured on its current wording, in November 2025, to 25.0 per cent now.
+How the Ramp AI Index and the Census survey measure adoption
+From Ramp's AI Index page, the Census Bureau's BTOS national file and the Federal Reserve's April 2026 note on adoption measures, which describes the BTOS sample.Ramp AI IndexCensus Bureau BTOS
+Latest figure56.8% (October 2026)25.0% (19 October to 1 November 2026)
+What counts as using AIA paid transaction for an AI product or service in the monthThe business says it used AI, now called SI, in any business function in the past two weeks
+How it is measuredCard, invoice and ACH payments matched by merchant name and line itemA respondent answers a survey question
+Who is coveredMore than 85,000 businesses that use RampA sample of 1.2 million businesses, about 200,000 asked each fortnight
+What it missesFree tools and personal accounts, by Ramp's own accountUse the respondent does not know about. 13.3% answered Do not know
+How oftenMonthlyEvery two weeks
+Ramp counts a business as an adopter in a month when it records a positive transaction for an AI product or service, including subscriptions, tokens and API spending, identified from merchant names and line items. Its page says the method likely underestimates adoption, because free tools and staff using personal accounts leave no payment behind. The Census question, which the Bureau broadened in November 2025 from AI "in producing goods or services" to AI "in any of its business functions", captures free tools but depends on the person filling in the form knowing what the business uses.
+Why the two AI adoption rates are so far apart
+The main reason is the sample. The Federal Reserve's Jeffrey Allen wrote in an April 2026 note that the BTOS distribution generally mirrors the population of firms, and most firms are small. Ramp's sample is businesses that chose its corporate card and spend management platform, which is not a random draw of U.S. firms. Ramp does not say on its page that it reweights its sample to the national business population.
+The gap is widest where AI use is lowest. Ramp's accommodation and food figure is 2.4 times the Census figure, against about 1.6 to 1.7 times in information, finance and professional services. Analysis: that pattern fits a sample effect. A restaurant that runs its spending through Ramp is likely to be larger and more office-like than the typical restaurant in the Census sample, while an information company is digital in either sample.
+Ramp's industry figures and the BTOS sector file. The ratio is Komposite's arithmetic.IndustryRamp, OctoberBTOS, 19 Oct to 1 NovRamp divided by BTOS
+Information80.1%49.6%1.6
+Finance and insurance74.3%42.7%1.7
+Professional, scientific and technical services70.8%40.8%1.7
+Accommodation and food services35.0%14.3%2.4
+All businesses56.8%25.0%2.3
+How AI use by business size differs between Ramp and the Census
+Size works differently in the two. In the Census data, use rises steadily with headcount, from 23.4 per cent at businesses with one to four employees to 44.0 per cent at those with 250 or more. Ramp's figure peaks in its mid-market segment at 66.7 per cent and falls to 59.0 per cent among enterprises. Analysis: one possible reason, which Ramp's page does not test, is that large companies are more likely to buy AI through enterprise software contracts or cloud bills that do not show up as a separate AI merchant.
+BTOS cycle for 19 October to 1 November 2026, from the employment size file, and Ramp's October 2026 segments. Ramp does not publish the employee or revenue cut-offs for its segments, so the rows do not line up one for one.BTOS employment sizeUsing AI (SI)Ramp size segmentPaid AI adoption
+1 to 4 employees23.4%Micro-SMB51.2%
+5 to 925.3%SMB63.2%
+10 to 1927.8%Mid-Market66.7%
+20 to 4928.1%Enterprise59.0%
+50 to 9933.1%
+100 to 24935.3%
+250 or more44.0%
+What changed when the Census Bureau renamed AI as Super Intelligence
+On 29 September 2026 President Trump signed Executive Order 14434, which tells executive agencies to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI" in public communications, websites and reports. It was signed the same day as the White House Accord on Super Intelligence with six AI companies. The Census Bureau applied the order to the survey itself. Beginning with the collection that opened on 19 October, the BTOS question asks whether the business used "Super Intelligence or SI (formerly referred to as Artificial Intelligence or AI)", a change the blogger Simon Willison spotted on the survey's about page. The Bureau's respondent FAQ now defines SI as computer systems that perform tasks normally requiring human intelligence.
+The share answering Yes did not move. The share answering No fell by 3.9 points and the share answering Do not know rose by 4.3 points, from 9.6 per cent to 13.9 per cent, and stayed there in the next fortnight.
+Share of U.S. businesses answering the question on use in any business function, from the Census Bureau's national BTOS file. The SI wording started with the collection that opened on 19 October, which asks about the previous two weeks. Standard errors on the Do not know share are 0.3 points or less.BTOS cycle (reference weeks)WordingYesNoDo not know
+24 Aug to 6 Sep 2026AI23.8%66.5%9.7%
+7 to 20 SepAI23.8%66.4%9.8%
+21 Sep to 4 OctAI24.6%65.8%9.6%
+5 to 18 OctSuper Intelligence (SI)24.2%61.9%13.9%
+19 Oct to 1 NovSuper Intelligence (SI)25.0%61.6%13.3%
+Analysis: a jump of that size in two weeks, against standard errors of a few tenths of a point, is far larger than the survey's normal movement. Komposite cannot prove the cause from published data, but the timing matches the new wording, and the obvious reading is that some respondents who would have said No to "AI" were unsure what "Super Intelligence" meant. The same collection also added a new question on whether employees used generative SI, which 26.8 per cent and then 27.6 per cent of businesses answered Yes.
+The Bureau has not, in anything Komposite found, said whether it will start a new series as it did in December 2025, when it judged that a wording change had produced a level shift. The Yes figure is the one most people quote, and it looks continuous, but anyone using the No or Do not know shares should split the series at 19 October.
+Which AI adoption figure to use
+Use the Census figure for a statement about U.S. businesses as a whole, because its sample is built for that. Use Ramp's figure for spending trends among companies that buy software, and for vendor shares, which the Census does not collect. Ramp reports that 44.8 per cent of its businesses paid Anthropic in October and 40.6 per cent paid OpenAI. Komposite reported in October that Apollo's chief economist drew on Ramp's token data to argue the payoff outside big tech is still missing.
+Mistakes to avoid when quoting either number
+Do not compare Census figures from before December 2025 with later ones, because the wording change created a break. Do not describe Ramp's figure as the share of all U.S. businesses. Ramp's own page calls it the share of businesses on Ramp. Do not compare a Ramp month with a single Census fortnight without saying the periods differ. And do not treat the Census Do not know share after 19 October as a sign of new uncertainty about the technology itself, when the question changed underneath it.
+The next Census release, covering 2 to 15 November, is due on 3 December. Executive Order 14434 also gave the President's science adviser 60 days to send proposed legislative language for a federal definition of Super Intelligence, a deadline that fell on 28 November.
+Checked 28 November 2026 against Ramp's AI Index page (data through October 2026), the Census Bureau's BTOS national, size and sector files (cycle published 19 November), its December 2025 wording note and respondent FAQ, Executive Order 14434 and the Federal Reserve's April 2026 note. The ratios and the changes between cycles are Komposite's arithmetic.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
+# Every Nvidia Nemotron 3 and 3.5 Model Since December 2025: Parameters, Context Length, Licence and the Benchmarks Nvidia Published
+
+URL: https://kompositenews.com/ai/nvidia-nemotron-3-and-3-5-models-parameters-licences-benchmarks/
+Section: AI
+By: Komposite News Staff
+Published: 2026-11-28T21:00:00Z
+Updated: 2026-11-28T21:00:00Z
+
+Nvidia's Nemotron 3 and 3.5 releases from Dec 2025 to Nov 2026: parameters, context, licence and benchmarks. Every release since Ultra in June uses OpenMDW 1.1.
+
+Nvidia has released 13 main Nemotron 3 and 3.5 models since 15 December 2025, from a 1.55 billion-parameter reranker to the 550 billion-parameter Nemotron 3 Ultra, and every one since Ultra in June has shipped under the OpenMDW 1.1 licence instead of Nvidia's own Nemotron licence. The model cards also show that Nvidia's published scores for a given model change from card to card, so a reader comparing Nemotron releases should take each number from the same table.
+The record below is Komposite's, from the Hugging Face card of each release, read on 28 November. Nvidia's Hugging Face account holds 235 repositories with Nemotron in the name. Most are quantised copies or research checkpoints, which are left out here.
+Every Nemotron 3 and 3.5 release, with size and licence
+Each row from the model's Hugging Face card, read on 28 November 2026. Release dates are the dates the cards give. Parameter counts and context lengths are Nvidia's. Quantised copies (FP8, NVFP4, GGUF) and research checkpoints under the Nemotron Labs name are left out.ModelReleasedParameters (total / active)ContextLicenceWhat it does
+Nemotron 3 Nano 30B-A3B15 Dec 202530B / 3.5BUp to 1M tokensNemotron Open Model LicenseText, reasoning
+Nemotron 3 Super 120B-A12B11 Mar 2026120B / 12BUp to 1MNemotron Open Model LicenseText, reasoning
+Nemotron 3 Nano 4B16 Mar 20263.97BUp to 262KNemotron Open Model LicenseSmall text model for edge devices
+Nemotron 3 Nano Omni 30B-A3B28 Apr 202631B / about 3BUp to 256KNVIDIA Open Model AgreementVideo, audio, image and text in, text out
+Nemotron 3 Ultra 550B-A55B4 Jun 2026550B / 55BUp to 1MOpenMDW 1.1Text, reasoning
+Nemotron 3.5 Lightning 30B-A3B11 Aug 202630B / 3BUp to 1MOpenMDW 1.1Text, reasoning
+Nemotron 3.5 Super VL 120B-A12B15 Oct 2026120B / 12BUp to 1MOpenMDW 1.1Vision and language
+Nemotron 3.5 Bolt 74B-A9B15 Oct 202674B / 9BUp to 256KOpenMDW 1.1Compressed from Super VL, for local agents
+Embed 8B and Rerank 8B20 Oct 20268BOpenMDW 1.1Search retrieval, built on Mistral's Ministral 3
+Nemotron 3.5 Bolt E4B23 Oct 20268B / 4B effective64KOpenMDW 1.1, plus Apache 2.0 for Gemma 4Post-trained from Google's Gemma 4 E4B
+Nemotron 3.5 Transcribe 30B-A4B28 Oct 202634B / 4.3B65,536 tokens, up to 1 hour of audioOpenMDW 1.1Speech recognition
+Nemotron 3.5 Rerank 1BPublic since 13 Nov, card says 30 Nov1.55BOpenMDW 1.1Search reranking, built on Ministral 3 3B
+Most of the large models are mixtures of experts, which route each token through a small share of the network. Nemotron 3 Ultra holds 550 billion parameters and uses 55 billion per token. Super holds 120 billion and uses 12 billion. The family mixes Mamba-2 layers, a design that handles long inputs cheaply, with standard attention layers. Nvidia lists a context of up to one million tokens for Nano, Super, Ultra, Lightning and Super VL.
+Two releases are not Nvidia's own base models. Bolt E4B is post-trained from Google's Gemma 4 E4B, and its card says Gemma 4 itself remains under Apache 2.0. Embed 8B and Rerank 1B start from Mistral's Ministral 3 models. Bolt 74B, according to its card, was compressed from Super VL and has a 2-bit version that fits in 24GB of memory.
+Why Nvidia switched Nemotron to the OpenMDW licence
+Nvidia has not explained the switch on any of the cards. What the cards show is the timing. Nano 30B, Super and Nano 4B use the NVIDIA Nemotron Open Model License. Nano Omni in April used a third text, the NVIDIA Open Model Agreement. From Ultra on 4 June, every release in the table uses OpenMDW 1.1, a licence written for models rather than code.
+From the Nemotron Open Model License (version dated 15 December 2025) and the OpenMDW 1.1 text. Komposite's summary, not legal advice.TermNVIDIA Nemotron Open Model LicenseOpenMDW 1.1
+Used forNano 30B, Super, Nano 4BEvery release since Ultra in June 2026
+Commercial useYes, the licence says the works are commercially usableYes, the grant is to deal in the materials without restriction
+What it coversThe model and derivative worksWeights and architecture, plus data, documentation and software released with them
+AttributionA Notice file stating the model is licensed by NVIDIA under its Nemotron licenceKeep the licence and existing copyright and origin notices
+Ends if you sueYes, over patent or copyright claims about the modelYes, over patent or copyright claims, unless you are countersuing
+Other termsDelaware law, Santa Clara courts, export and sanctions complianceNo field-of-use limits, no rules on outputs
+Analysis: for a company building on these models, the practical change is small but real. Both licences allow commercial use and derivatives, and neither restricts outputs. OpenMDW drops Nvidia's required notice wording and its Delaware choice of law, and it explicitly covers the data and documentation released with the weights. That makes an OpenMDW Nemotron easier to fold into a product that already ships Apache or MIT software.
+What benchmarks Nvidia published for each Nemotron model
+Each card carries its own benchmark table, and the tables are not consistent. The early cards report SWE-bench through the OpenHands agent and a hard subset of Terminal-Bench. From Ultra on, the cards switch to SWE-bench Verified and Terminal-Bench 2.1. Komposite took the four benchmarks that appear most often.
+Each model's score as reported on its own Hugging Face card, with the benchmark version in brackets where the card names one. Humanity's Last Exam is without tools. The versions differ, so read down a column with care.ModelGPQAHumanity's Last ExamSWE-benchTerminal-Bench
+Nemotron 3 Nano 30B73.010.638.8 (OpenHands)8.5 (hard subset)
+Nemotron 3 Super 120B79.2318.2660.47 (OpenHands)25.78 (hard subset)
+Nemotron 3 Ultra 550B87.026.770.7 (Verified)56.4 (2.1)
+Nemotron 3.5 Lightning 30B75.44 (Diamond)11.72 (text only)51.56 (Verified)24.58 (2.1)
+Nemotron 3.5 Super VL 120B89.52 (Diamond)31.79 (text only)71.10 (Verified)60.67 (2.1)
+Nemotron 3.5 Bolt 74B88.83 (Diamond)28.73Not reported53.93 (2.1)
+On Nvidia's own numbers, the October Super VL release scores above the much larger Ultra on GPQA, Humanity's Last Exam and Terminal-Bench 2.1, with under a quarter of Ultra's active parameters per token. The same card shows Ultra ahead on SWE-bench Verified.
+The same model scores differently on different Nvidia cards
+When a later card lists an earlier Nemotron as a comparison, the score often differs from the one on the earlier model's own card. Some gaps come from a changed benchmark version, such as Super's SWE-bench result moving from the OpenHands harness to Verified. Others appear with the benchmark name unchanged. Lightning scores 24.58 on Terminal-Bench 2.1 on its own card and 23.46 on the Bolt 74B card two months later.
+Scores for the same model in two of Nvidia's own model cards, from the Nano, Super, Ultra, Lightning, Super VL and Bolt 74B cards. Komposite's comparison.ModelBenchmarkOn its own cardOn a later Nvidia cardLater card
+Nemotron 3 NanoGPQA73.074.05 (Diamond)Lightning
+Nemotron 3 NanoHumanity's Last Exam, no tools10.610.89Lightning
+Nemotron 3 SuperHumanity's Last Exam, no tools18.2620.30Lightning
+Nemotron 3 SuperSWE-bench60.47 (OpenHands)63.08 (Verified)Lightning
+Nemotron 3 UltraHumanity's Last Exam26.729.2 (text only)Super VL
+Nemotron 3 UltraSWE-bench Verified70.773.9Super VL
+Nemotron 3 UltraTerminal-Bench 2.156.454.8Super VL
+Nemotron 3.5 LightningHumanity's Last Exam, no tools11.7210.47Bolt 74B
+Nemotron 3.5 LightningTerminal-Bench 2.124.5823.46Bolt 74B
+None of the gaps is large, and re-running a benchmark gives slightly different results. But some of them are bigger than the margins Nvidia uses to rank models in the same tables, which is why a comparison should take all its numbers from one card.
+Where Nvidia's own tables show rivals ahead
+The cards are candid about competitors. On the Lightning card, Nvidia's model has the top score on none of the 14 benchmark rows. Alibaba's Qwen 3.6 35B leads most of them, and Google's Gemma 4 26B leads on SciCode, IFBench and one agent test. On the Super VL card, Qwen3.8-Flash-Next scores 85.80 on Terminal-Bench 2.1 against Super VL's 60.67. Nvidia's case for these models rests on running speed, memory use and the licence rather than on topping every table. Licence terms are where open models now compete: Mistral released Large 4 under a modified MIT licence that requires a deal for hosted services, a condition neither Nemotron licence imposes. Komposite covered the Super VL and Bolt launch in October.
+How to check a Nemotron model's terms before using it
+Open the model's Hugging Face page and read the license field at the top of the card, not the family name. Two releases in the same month can carry different licences.
+Read the governing terms line in the card. Bolt E4B adds Gemma 4's Apache 2.0 terms to OpenMDW.
+Check the release date section, which can differ from the date the repository was created.
+Take benchmark scores from a single table, and note the benchmark version beside each number.
+Mistakes to avoid when comparing Nemotron releases
+Do not read "30B-A3B" as a 30 billion-parameter dense model. The first number is total parameters and the second is active per token. Do not assume a quantised copy, such as an NVFP4 or 2-bit GGUF file, scores like the full-precision model. Bolt 74B's card shows its 24GB version below the BF16 version on most rows. And do not date a model by its repository. The Nano 30B repository was created on 4 December 2025, eleven days before the release date its card gives.
+The newest entry, Rerank 1B, has been downloadable since 13 November, and its card gives a release date of 30 November, the next date on Nvidia's own Nemotron calendar.
+Checked 28 November 2026 against the Hugging Face model cards linked in the first table, the NVIDIA Nemotron Open Model License (version of 15 December 2025) and the OpenMDW 1.1 licence. The licence count by release and the cross-card score comparison are Komposite's.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # Every Item 1.05 Cybersecurity 8-K Filed in 2026: 18 Companies, Days From Discovery to Filing and the Amendments
 
 URL: https://kompositenews.com/cybersecurity/item-1-05-cybersecurity-8-k-filings-2026/
@@ -527,109 +776,3 @@ Prices have not fallen much. The S&P 500 closed at 7,499.36 on 30 June and 7,580
 What the figures do not show
 FINRA's series covers member broker-dealers only. It does not include loans that banks make against securities, leverage inside funds, or the borrowing embedded in options and leveraged exchange-traded products. Debit balances also tend to rise with prices, because higher collateral values let investors borrow more against the same holdings. A drop of 3.6 per cent from the top is modest next to the falls in the table.
 Why it matters: margin loans are callable, and when prices fall, brokers can demand more collateral or sell positions, which can add to the decline. The rise into June was large by the standards of the past 30 years, and the unwinding has been slow. Komposite has reported on other pockets of leverage this year, including the hedge-fund basis trade in Treasuries, and on bitcoin's November slide, during which the largest bitcoin fund shed 46m shares.
-
----
-
-# Sixty-eight days to finish the upper C-band auction
-
-URL: https://kompositenews.com/technology/sixty-eight-days-to-finish-the-upper-c-band-auction/
-Section: Technology
-By: Komposite News Staff
-Published: 2026-11-17T13:00:00Z
-Updated: 2026-11-17T13:00:00Z
-
-FCC Auction 115 bidding starts 27 April 2027, 68 days before the statutory 4 July deadline; Auctions 107 and 110 took 71 and 91 days, by our count.
-
-Bidding in the Federal Communications Commission's upper C-band auction opens on 27 April 2027, the FCC said on Friday, 68 days before the 4 July 2027 date by which Congress told it to finish.
-The notice, DA 26-1219, sets the rules for Auction 115: 3,248 flexible-use licences covering 160 megahertz between 3.98 and 4.14 GHz, sold as eight 20-megahertz blocks in each partial economic area of the contiguous United States, with 15-year renewable terms. Applications open at noon Eastern time on 6 January and close at 18:00 on 20 January. Upfront payments are due by 18:00 on 18 March, a mock auction runs on 21 April and the first round follows six days later.
-Where does the 4 July deadline come from?
-From the budget law signed on 4 July 2025. The notice quotes Section 40002(b)(2) of Public Law 119-21, which directs the commission to "complet[e] a system of competitive bidding not later than 2 years after the date of enactment of this Act for not less than 100 megahertz in the band between 3.98 gigahertz and 4.2 gigahertz." Auction 115 offers 160 megahertz, more than the floor. The law does not define "complete" in the passage the notice quotes, and the notice does not say which stage of the auction the agency treats as completion. The deadline falls on a Sunday.
-The FCC's own record suggests the date will be tight if the auction runs at the pace of its predecessors. Komposite took the phase dates of the two most recent mid-band clock auctions from the agency's public reporting system. Auction 107, the first C-band sale, began on 8 December 2020; its clock phase ended on 15 January 2021 and its assignment phase, in which winners bid for specific frequencies, ended on 17 February, 71 days after the first round. Auction 110 took 91 days from first round to final assignment. The same spans counted from 27 April 2027 end on 7 July and 27 July.
-Komposite's arithmetic from phase dates in the FCC's Auction Public Reporting System and the schedule in Public Notice DA 26-1219. Days are counted from the first day of bidding to the last day of the assignment phase. Past auctions are a guide to pace, not a forecast.AuctionBidding openedAssignment phase endedDaysSame length from 27 April 2027 ends
-Auction 107 (3.7-3.98 GHz)8 Dec 202017 Feb 2021717 July 2027
-Auction 110 (3.45-3.55 GHz)5 Oct 20214 Jan 20229127 July 2027
-Auction 107, clock phase only8 Dec 202015 Jan 2021 (clock)384 June 2027
-Auction 110, clock phase only5 Oct 202116 Nov 2021 (clock)428 June 2027
-Statutory deadline for Auction 11527 Apr 2027684 July 2027
-The clock phase alone would fit comfortably. Auction 107's took 38 days and Auction 110's 42, which from 27 April would end in early June. Auction 115 uses the same two-phase design, an ascending clock auction for generic blocks followed by an assignment phase, and the number of rounds a day is at the FCC's discretion. The notice declines a request from CTIA and Verizon to commit to "no fewer than four rounds per day", saying the agency will instead adjust the schedule, the activity requirement and the price increments "only as needed to bring the auction to a timely close".
-Who asked for more time, and what did they get?
-The carriers asked for a later start to the paperwork, not to the bidding. CTIA, the wireless trade group, AT&T and T-Mobile wanted the short-form deadline pushed back to shorten the quiet period during which applicants may not discuss bids, CTIA arguing that the industry was "just coming out of the quiet period for Auction 113". The notice declines, saying the schedule weighs "the statutory deadline for completing a system of competitive bidding" among other things. It designates AT&T, T-Mobile and Verizon as nationwide providers for the anti-collusion rule, as in past auctions.
-The money rules follow Auction 107 closely. Minimum opening bids are $0.03 per megahertz-pop in the 50 largest markets, $0.006 in the next 50 and $0.003 elsewhere, with a floor of $1,000 a block, the same tiers the FCC used in 2020. Upfront payments are roughly half the opening bids. There is no aggregate reserve price. The notice repeats that minimum bids "are not meant to predict the value of the spectrum". For scale only, Auction 107 raised $81.17bn in gross proceeds for 280 megahertz, by the FCC's figures, or about $290m a megahertz by our division; on top of their bids, Auction 115 winners must pay their share of the costs of moving satellite services out of the band, incentive payments to satellite operators that clear on time, and rebates for retrofitting aircraft radio altimeters, the notice says.
-The July comment notice had proposed most of what Friday's notice adopts; comments closed on 24 August and replies on 8 September. Light Reading reported that the FCC expects the band to be "lit up for most Americans before the end of 2030". Komposite has covered the scramble for mid-band and low-band airwaves, including SpaceX's agreement to buy 800 MHz licences from Grain Management in October, and the FCC's equipment authorisation rule in September.
-The next fixed date is the online application tutorial, due by 11 December, followed by the filing window 50 days from now. Whether the FCC can finish both phases in 68 days will be visible in the round schedule it publishes a week before bidding begins.
-
----
-
-# The Entity List has not grown since October 2025
-
-URL: https://kompositenews.com/policy/the-entity-list-has-not-grown-since-october-2025/
-Section: Policy
-By: Komposite News Staff
-Published: 2026-11-14T14:20:00Z
-Updated: 2026-11-14T14:20:00Z
-
-BIS has added no one to the Entity List since 9 October 2025, 401 days, by our Federal Register count; Bessent said Commerce held up Megaspeed.
-
-The Commerce Department has not added a single company or person to the Entity List, Washington's main export blacklist, since 9 October 2025, by Komposite's count of rules in the Federal Register. That is 401 days. On Friday the Treasury Secretary, Scott Bessent, said four other departments had wanted one company, Megaspeed, on the list "for months".
-"Treasury, War, USTR and State — they were in favor of putting Megaspeed on the entity list for months," Bessent said on CNBC's Squawk Box on Friday 13 November, according to the network's transcript. "But Commerce has the pin — Commerce BIS has the pin." The transcript's "pin" is the idiom Fortune and other outlets rendered as "pen": the Bureau of Industry and Security, part of Commerce, writes the list. "And you will have to ask them about their internal process," Bessent said.
-Commerce has disputed a related account. Kristen Eichamer, a department spokeswoman, told Axios that Bessent and Howard Lutnick, the commerce secretary, had "no such conversation" about Megaspeed in the White House Situation Room, TNW reported, and an unnamed spokesperson told Semafor that "Treasury and Commerce have a great working relationship." Asked about the meeting on Friday, Bessent said: "We don't repeat conversations in the Situation Room." Megaspeed, a Singapore-based cloud company, has said inspections found no evidence of violations, as Komposite has reported, and Nvidia barred sales and shipments to it in June 2025, according to a spokesman quoted by The Wall Street Journal.
-How long has the list been frozen?
-About twice as long as any earlier gap since 2018. Komposite searched all rules from the Bureau of Industry and Security that mention the Entity List and counted those whose titles announce additions. In every year from 2018 to 2024 there were between seven and 17. In 2025 there were six, the last on Thursday 9 October 2025, adding 29 entries covering 26 entities in China, Turkey and the United Arab Emirates. In 2026 there have been none. The longest previous gap between such rules in our count was 196 days, from October 2018 to May 2019.
-Komposite's count of rules from the Bureau of Industry and Security whose titles announce additions to the Entity List, from the Federal Register's own search of rules published since 1 January 2018. Corrections are excluded. Some sanctions rules have added names under other titles in past years, so earlier totals may be understated; none has done so since October 2025, by our check of all 16 BIS rules published since.YearFederal Register rules adding names to the Entity List
-20188
-20197
-20208
-202112
-202211
-202317
-202411
-20256 (the last on 9 October)
-2026, to 14 November0
-We also read every rule the bureau has published since 9 October 2025: 16, including a correction. None adds a name. Two take names off. A rule of 12 November 2025 removed one Chinese entity and six aliases of another, and a rule of 24 August 2026 removed one entity in Turkey, with a companion rule removing two Hong Kong addresses. The freeze is not a matter of one company; by our count no name of any kind has gone on the list in 13 months.
-The dates line up awkwardly with the Megaspeed file. The last additions were published the day before Singapore's police confirmed, on 10 October 2025, that they were investigating Megaspeed, and four days before Senator Tom Cotton's letter of 13 October 2025 asked Lutnick to investigate it, as Komposite has reported. Nothing in the Federal Register since then mentions the company.
-The last full year of additions was not small. The four rules published after the change of administration in January 2025 added 140 entities. One of them, the rule of 16 September 2025, included a single entity in Singapore among 32.
-Komposite's compilation from the abstracts of each rule in the Federal Register. The four rules published after 20 January 2025 added 140 entities between them, by our addition.PublishedRuleNames addedWhere
-16 Jan 20252025-0048016 entitiesBefore the change of administration
-16 Jan 20252025-0070411 entitiesBefore the change of administration
-28 Mar 20252025-0542670 entitiesChina and other destinations
-28 Mar 20252025-0542712 entitiesChina and other destinations
-16 Sep 20252025-1789332 entitiesChina 23, Turkey 3, UAE 2, India, Iran, Singapore and Taiwan 1 each
-9 Oct 20252025-1950826 entities, 29 entriesChina 19, Turkey 9, UAE 1 (entries)
-What does the trade truce have to do with it?
-The pause began weeks before a deal with Beijing, and the deal froze a related rule. On 30 September 2025 the bureau published an interim rule under which any company at least 50 per cent owned by listed entities would automatically face the same restrictions, a standard it said was "designed to be consistent with longstanding Department of the Treasury practice". It was in force for 41 days. A White House fact sheet of 1 November 2025 said the United States would "suspend for one year, starting on November 10, 2025" that rule, as part of an agreement under which China would suspend rare-earth export controls "that it announced on October 9, 2025" — the same day as the last American additions.
-The suspension rule said that "BIS will continue to evaluate U.S. national security and foreign policy interests related to these non-listed foreign affiliates of listed entities" and scheduled the 50 per cent rule to return on 10 November 2026. It did not return. A final rule published on Monday 9 November extends the suspension "through January 10, 2027", 62 days, and gives no reason. Its footer shows it was filed with the Federal Register at 4:15 p.m. on Thursday 5 November. The rule also misdates its subject: its background says the affiliates rule was published "On September 20, 2025", while the dates paragraph of the same rule, and the Federal Register itself, say 30 September.
-Why would a listing matter for Megaspeed?
-A listing turns a company into a licence requirement. The Export Control Reform Act, cited in this week's rule, authorises Commerce to maintain "a list of foreign persons and end uses that are determined to be a threat to the national security and foreign policy of the United States" and to restrict exports to them. Without a listing, suppliers rely on their own checks. Singapore's police have charged five people and six companies in a parallel server case, and the island's interior ministry said Washington had given "limited" help on Megaspeed, as Komposite reported in our timeline of that inquiry.
-Megaspeed does not appear in American corporate disclosure at all. An SEC full-text search for the name across filings since January 2024 returns no results, by our check on Saturday, so no US-listed company has named it as a customer, supplier or risk. Bessent's broader complaint on Friday was about that gap. "I think there is a lot of leakage in the system and we are constantly working to close that down," he said, adding that chips had gone to "what were obviously pass-through shell companies".
-Why it matters: the Entity List is the export system's most direct tool, and for 13 months it has not been used to add anyone, while the more automatic 50 per cent rule has been suspended as a bargaining chip with Beijing. Agencies that favour listing are now saying so in public, and the agency that decides has not explained its process. Earlier reporting set out how Commerce's own Megaspeed inquiry was paused at the Justice Department's request.
-The next fixed dates are close. Nvidia reports results on Tuesday 17 November. Lutnick has agreed to testify before the Senate Banking Committee on 10 December, Fortune reported. The suspension of the 50 per cent rule runs out on Sunday 10 January 2027, 57 days from now, unless Commerce extends it again.
-
----
-
-# Microsoft moves its outage start six hours earlier
-
-URL: https://kompositenews.com/technology/microsoft-moves-its-outage-start-six-hours-earlier/
-Section: Technology
-By: Komposite News Staff
-Published: 2026-11-14T14:00:00Z
-Updated: 2026-11-14T14:00:00Z
-
-Microsoft's final record dates its 12-13 November 2026 Exchange Online outage from 10:05 to 16:10 GMT next day, 30h05m. Our SLA arithmetic.
-
-Microsoft's closed record of this week's Exchange Online outage puts its start at 10:05 GMT on Thursday 12 November, six hours and 12 minutes earlier than the time the incident carried while it was open, and its end at 16:10 GMT on Friday 13 November. On those times the outage lasted 30 hours and 5 minutes.
-The revised times appear in Microsoft's service-health record for incident EX1550543, as copied from the University of Pennsylvania's Microsoft 365 console, which marked it restored in a final update at 04:15 GMT on Saturday. The companion incident covering other Microsoft 365 services, MO1550821, was given the same start and end. When Komposite read the record on Friday, EX1550543 began at 16:17 GMT and MO1550821 at 18:26 GMT. Microsoft has not said why it moved the start.
-For the first time Microsoft also gave a cause. "The incident was introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change," it wrote, first at 17:57 GMT on Friday and again in the final status. "This was a technical issue not related to cyber or AI / agents." The same update apologised: "We are deeply sorry for the disruption this incident has caused you and your business."
-The SLA arithmetic, redone
-The earlier start does not change the credit tier for a user who was out from beginning to end. Under Microsoft's Online Services service-level agreement, Exchange Online downtime is "Any period of time when users are unable to send or receive email with Outlook Web Access", and credits step up at 99.9, 99 and 95 per cent monthly uptime. Thirty hours and 5 minutes is 1,805 minutes, which leaves 95.82 per cent of a 30-day November, by our arithmetic. That is below 99 per cent, worth a 50 per cent credit on the month's Exchange Online fee, but above the 95 per cent line that would have meant a full refund.
-Komposite's arithmetic on a 30-day month of 43,200 minutes, for a single user unable to send or receive mail in Outlook on the web for the whole period, using the times in Microsoft's service-health record and the tiers in its Online Services SLA. Microsoft measures downtime in user-minutes across a tenant, so most organisations will land in lower tiers.BasisMinutes outUptime for that user in NovemberCredit tier under the SLA
-Start as first logged (16:17 GMT Thursday) to the final end time1,43396.68%Below 99%: 50% of the month's fee
-Start as now recorded (10:05 GMT Thursday) to the final end time1,80595.82%Below 99%: 50% of the month's fee
-Needed for the 100% tier (below 95%)2,16095.00%Would have required an outage until 22:05 GMT Friday
-On Friday we calculated that a user out since the old start would cross the 95 per cent line at 04:17 GMT on Saturday if the outage continued. It did not; on the closed record the full-refund threshold would have needed the outage to last until 22:05 GMT on Friday. Microsoft's agreement also says credits are "your sole and exclusive remedy", and customers must claim them by the end of the month after the incident, so by 31 December for most monthly subscriptions.
-Restored on paper, monitored for 12 hours
-The recorded end time came before the updates stopped saying recovery was incomplete. At 20:02 GMT on Friday, almost four hours after the 16:10 end time, Microsoft wrote: "We do not have an ETA for full recovery yet. Service access can recover before mail flow fully normalizes." At 22:00 GMT it said: "Due to the severity of impact this incident caused, we're monitoring for an extended period." The final status came 12 hours after the recorded end. By our count, EX1550543 ran to 41 updates and MO1550821 to 37.
-The final list of affected services is long. MO1550821's closing text names Exchange Online, the Microsoft 365 admin centre, Microsoft 365 apps, the Apps admin centre, Microsoft 365 Education, Copilot, Defender for Office 365, Defender XDR, Fabric, Graph, Intune, Planner and Power Apps among others, and repeats that "Elements of those services that do not depend on interaction with Exchange Online remained functional." For Copilot, Microsoft said users "may be unable to load Copilot Chat or receive responses", and that its experiences may be unable to reach work email, calendars and files, a reminder of how much of the company's AI product depends on the mailbox.
-Read together, the explanations have moved since Thursday. The early updates spoke of servers failing health checks and an overwhelmed connection process; early on Friday Microsoft said it was reverting "a recent network configuration change"; the final status links a recent change to an earlier capacity upgrade. That sequence is consistent with an investigation narrowing, but the final status is still labelled a "Preliminary root cause".
-When does the full report arrive?
-Microsoft's final status promises "a preliminary Post-Incident Report within two business days and a final Post-Incident Report within five business days". Counting from Friday's end, that means Tuesday 17 November and Friday 20 November, by our calendar. Microsoft's published service description is stricter on the first of those: a preliminary report "within 48 hours of incident resolution", which would have been 16:10 GMT on Sunday.
-The report will be read for two things this record cannot answer: why the start moved to 10:05, more than six hours before the first public update at 16:20 GMT, and which customers and regions were affected in those hours. Komposite's account of the outage while it was running, and of how the SLA tiers apply, appeared on Friday. Organisations weighing how much mail to keep in a single provider's cloud have made different choices.
