@@ -285,6 +285,50 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# Are Older Business Owners Really Behind on AI? Luzran's Perry Luzier Says Age Is Only Part of the Story
+
+URL: https://kompositenews.com/business/older-small-business-owners-ai-adoption-age-luzran-perry-luzier/
+Section: Business
+By: Cory Chamberlain
+Published: 2026-12-01T22:00:00Z
+Updated: 2026-12-01T22:00:00Z
+
+Payment data shows Baby Boomer small business owners paying for AI at less than half the rate of Millennials. Luzran founder Perry Luzier says method matters more than age.
+
+More than half of America's small business owners are 55 or older, according to Census data. When it comes to paying for AI, the oldest of them trail well behind.
+That is the picture from a May 2026 report by the JPMorganChase Institute, which measured AI adoption by tracking payments to AI services through Chase business accounts instead of asking owners about their habits. By the end of 2025, 10.3% of firms classified as Baby Boomer-owned had paid for an AI service, less than half the 22.1% rate for Millennial-owned firms. Generation X firms reached about 16.9%, and Generation Z firms 18.6%.
+The institute used authorized signers on Chase business accounts as a proxy for owners, assigning each firm to a generation by its youngest identified owner. Its figures track business purchases, which may differ from what each owner does personally.
+Read quickly, the data says younger owners are ahead and age explains why.
+Perry Luzier thinks age explains only part of it.
+Luzier, 22, founded Luzran, an Atlanta company that builds AI systems for service businesses.
+"I have found that the owners twice my age catch on as fast as anyone once they have a clear way to start," he said in an interview with Komposite News.
+In his view, the real divide is about approach. "What separates owners is whether they have a method for deciding where AI belongs," he said.
+Age may track with adoption, but it says little about whether an owner can learn to use AI well.
+Two ways to count AI use
+Part of the confusion is over what counts as using AI. Surveys, which ask owners whether they use it, run much higher than payment records.
+Thryv, which sells AI marketing software to local service businesses, surveyed 561 small and midsize business decision-makers in April 2026. None were Thryv customers. In that survey, 66% said they use AI, up from 55% a year earlier. Seventy percent said they need more training to use it well.
+The two figures measure different things. A free chatbot shows up in a survey answer but not in a payment record. An owner who tried a chatbot once can answer yes to a survey without changing anything about how the business runs.
+What gets in the way
+In a spring 2026 SoFi survey of more than 500 owners, privacy and security ranked well ahead of job losses among AI concerns. Thirty-six percent named data privacy and security as their biggest worry, 15% the time and complexity of learning the tools, 14% the risk of errors and 11% AI replacing human jobs.
+The Federal Reserve's Small Business Credit Survey, fielded in fall 2025, points to practical barriers. Among employer firms already using AI, the top challenges were accuracy, at 46%, and adapting tools to meet business needs, at 43%. Among employer firms planning to start, 54% cited finding tools that fit, and 37% the time needed to set them up or train staff.
+Each of those comes down to deciding which tools fit the business and who answers for them when they fail.
+The audit comes first
+"The most expensive lesson I have learned at Luzran came from skipping the discovery on early projects," Luzier said.
+On one project, he took a client straight into building a central AI system without first auditing how the business ran. He was diagnosing the business and building the system at once, and problems surfaced mid-project that a diagnosis would have caught at the start.
+"I picked the tool before I sorted the work, and that is what most owners do with AI," he said, describing the owners he works with.
+He turned that project into a rule. Every Luzran engagement now opens with an AI Infrastructure Audit, the firm's review of where a business loses time and revenue, before any tool is chosen or recommended.
+The lesson applies to any business. A diagnosis is cheap before a project starts. Once the build is underway, every problem it would have caught costs more to fix.
+Built inside client businesses
+Luzier is the author of The AI Manager. Luzran builds the systems that handle intake, follow-up, scheduling and knowledge capture for owner-operated service businesses across metro Atlanta.
+For Abrams BC&A Services, a business consulting and accounting firm, Luzran built an operational dashboard and taught the team where AI could support the business.
+Luzran's process, which the firm calls the Infrastructure Doctrine, starts with the question Luzier tells owners to answer before buying anything. What work does the business actually do, and which of it should a machine handle?
+Where experience may count
+The payment data shows who is paying for AI. It says nothing about why.
+Where experience helps most is in deciding where AI belongs. An owner with 30 years in a trade already knows which jobs are routine and where a small mistake turns expensive, and the sort depends on that knowledge.
+Paying for a tool is different from knowing where it fits. Younger owners may be starting faster, and older owners often know their businesses better. The owners who gain the most may be the ones who bring both. They are willing to adopt new tools, and they have the judgment to know which decisions should remain human.
+
+---
+
 # MiCA Crypto-Asset Service Providers by EU Country: 415 Firms on ESMA's Register, Five Months After the Transition Ended
 
 URL: https://kompositenews.com/crypto/mica-casp-register-by-country-november-2026/
@@ -733,46 +777,3 @@ Pay ratio median employeeAll employees worldwide, refreshed every three yearsUS 
 The narrative section would get shorter too. The Compensation Discussion and Analysis would have to cover three topics: the objectives of the pay programme in relation to strategy, the material elements of pay and how they are set, and, where applicable, whether the latest say-on-pay vote was considered. The current rule's list of 15 example topics would go. Tables of what executives would receive in hypothetical terminations or changes of control would be replaced by a qualitative description of the material terms, and director pay disclosure would become, in the fact sheet's words, "more principles-based".
 The proposal would also drop disclosure of risk-related pay policies and of equity grants made close to the release of material non-public information, and would let companies using long-form registration statements give pay data up to 120 days after year-end. The SEC has published the full proposing release.
 The proposal is the latest of several this year that pare back disclosure rules. Komposite reported in September on the SEC's plans to rescind the shareholder-proposal rule and to scrap the pay-to-play rule for investment advisers. The comment period, once the Federal Register prints the release, will run for 60 days from that date.
-
----
-
-# Margin debt slips 3.6 per cent from its June record
-
-URL: https://kompositenews.com/markets/margin-debt-slips-3-6-per-cent-from-its-june-record/
-Section: Markets
-By: Komposite News Staff
-Published: 2026-11-17T13:20:00Z
-Updated: 2026-11-17T13:20:00Z
-
-FINRA data show margin debt of $1.448tn in October 2026, 3.6% below June's $1.502tn record; the 49% rise into June was the steepest since 2007, by our count.
-
-Investors owed their brokers $1.448tn in margin debt at the end of October 2026, 3.6 per cent less than the record $1.502tn of June, according to monthly figures that the Financial Industry Regulatory Authority posted on Friday.
-The FINRA statistics count debit balances in customers' securities margin accounts at member brokers, money borrowed against shares and other securities. October's figure was down 2.1 per cent from September's $1.480tn and still 22.4 per cent higher than a year earlier, by our arithmetic. Free credit balances, the cash customers keep at brokers, were $210.3bn in cash accounts and $212.9bn in margin accounts. Netting both off the debit balance leaves $1.025tn of borrowing, up 29.7 per cent on October 2025.
-Most of the rise came in three months. Debit balances grew 6.8 per cent in April, 8.5 per cent in May and 6.1 per cent in June, adding $281.2bn between March's $1.221tn and the June record, by our arithmetic. Margin debt had first passed its previous high, October 2021's $935.9bn, in January 2025. Free credit balances have grown far more slowly: up 6.2 per cent on the year in cash accounts and 9.0 per cent in margin accounts.
-From FINRA's margin statistics; monthly changes are Komposite's arithmetic. Debit balances rose 22.6 per cent between December 2025 and June 2026.Month-endDebit balances ($bn)Change on the month
-December 20251,225.6+0.9%
-January 20261,279.0+4.4%
-February1,253.2&minus;2.0%
-March1,220.9&minus;2.6%
-April1,304.3+6.8%
-May1,415.6+8.5%
-June1,502.1+6.1%
-July1,417.2&minus;5.6%
-August1,453.8+2.6%
-September1,480.1+1.8%
-October1,448.4&minus;2.1%
-How unusual was the climb into June?
-Steeper than before any peak in the series except those of 2000 and 2007. Komposite took FINRA's spreadsheet, which runs monthly from January 1997, and marked each month that was the highest within 18 months on either side. There are seven. Margin debt rose 49.0 per cent in the 12 months to June 2026, from $1.008tn in June 2025. The rise into March 2000 was 80.5 per cent and into July 2007 62.6 per cent. The rise into October 2021, the last peak before this one, was 41.9 per cent.
-Komposite's analysis of FINRA's margin statistics, January 1997 to October 2026: debit balances in customers' securities margin accounts. A peak is the highest month within 18 months either side. Growth and falls are our arithmetic.Peak monthDebit balances ($bn)Growth in the 12 months into the peakLowest month in the next 12Fall to that low
-March 2000299.9+80.5%March 2001&minus;41.7%
-July 2007416.4+62.6%April 2008&minus;20.2%
-April 2011360.9+22.1%September 2011&minus;17.3%
-April 2015550.0+15.7%February 2016&minus;13.8%
-May 2018668.9+14.8%December 2018&minus;17.1%
-October 2021935.9+41.9%October 2022&minus;30.6%
-June 20261,502.1+49.0%July 2026 (so far)&minus;5.6%
-After every earlier peak, debit balances fell at least 13.8 per cent within a year. After the 2000 and 2021 peaks they fell by more than 30 per cent. So far the drop from June has been smaller: the low was July's $1.417tn, 5.6 per cent below the record, and the figure climbed again in August and September before October's decline. Those six episodes are a small sample, and a peak can only be identified with hindsight; the table shows what followed, not what will follow.
-Prices have not fallen much. The S&P 500 closed at 7,499.36 on 30 June and 7,580.07 on 30 October, a rise of 1.1 per cent, according to FRED, while margin debt fell 3.6 per cent over the same months. The index then lost 2.2 per cent to 7,416.59 by Monday's close. FINRA's November figure, which will show whether borrowing kept falling as prices did, is not due until next month.
-What the figures do not show
-FINRA's series covers member broker-dealers only. It does not include loans that banks make against securities, leverage inside funds, or the borrowing embedded in options and leveraged exchange-traded products. Debit balances also tend to rise with prices, because higher collateral values let investors borrow more against the same holdings. A drop of 3.6 per cent from the top is modest next to the falls in the table.
-Why it matters: margin loans are callable, and when prices fall, brokers can demand more collateral or sell positions, which can add to the decline. The rise into June was large by the standards of the past 30 years, and the unwinding has been slow. Komposite has reported on other pockets of leverage this year, including the hedge-fund basis trade in Treasuries, and on bitcoin's November slide, during which the largest bitcoin fund shed 46m shares.
