@@ -46,6 +46,7 @@
 
 ## Newest stories
 
+- [Who Can Redeem USD1 at $1? After the Saturday Depeg, BitGo's Terms, KPMG's Reserve Reports and the Rules That Start 18 January](https://kompositenews.com/crypto/usd1-depeg-who-can-redeem-bitgo-reserves-genius-act/): USD1 fell to 94 cents on Binance on Saturday 28 Nov. Only BitGo account holders can redeem it at $1, and the OCC's two-business-day rule starts 18 Jan 2027.
 - [Are Older Business Owners Really Behind on AI? Luzran's Perry Luzier Says Age Is Only Part of the Story](https://kompositenews.com/business/older-small-business-owners-ai-adoption-age-luzran-perry-luzier/): Payment data shows Baby Boomer small business owners paying for AI at less than half the rate of Millennials. Luzran founder Perry Luzier says method matters more than age.
 - [MiCA Crypto-Asset Service Providers by EU Country: 415 Firms on ESMA's Register, Five Months After the Transition Ended](https://kompositenews.com/crypto/mica-casp-register-by-country-november-2026/): ESMA's MiCA register lists 415 crypto-asset service providers in 28 countries as of 24 Nov 2026. Germany 135, mostly bank notices. France leads new licences. None in Poland.
 - [Ramp AI Index vs the Census Bureau Survey: Why One Puts U.S. Business AI Use at 56.8 Per Cent and the Other at 25 Per Cent](https://kompositenews.com/ai/ramp-ai-index-vs-census-btos-business-ai-adoption/): Ramp's AI Index says 56.8% of businesses paid for AI in October 2026. The Census BTOS says 25.0%. How each measure works, and what the Super Intelligence rename did.
@@ -53,7 +54,6 @@
 - [Every Item 1.05 Cybersecurity 8-K Filed in 2026: 18 Companies, Days From Discovery to Filing and the Amendments](https://kompositenews.com/cybersecurity/item-1-05-cybersecurity-8-k-filings-2026/): 18 companies filed Item 1.05 cyber 8-Ks in 2026 to 26 Nov. Median 9.5 days from detection to filing, 12 in health care, only 2 reported a material hit to results.
 - [Chase blames a bug, and the outage rule counts bugs](https://kompositenews.com/fintech/chase-blames-a-bug-and-the-outage-rule-counts-bugs/): Chase blamed a bug in on-premise hardware for its 16 Nov outage; the 2021 bank notice rule covers incidents 'from whatever cause', with 36 hours to report.
 - [Microsoft traces its mail outage to a July fix](https://kompositenews.com/technology/microsoft-traces-its-mail-outage-to-a-july-fix/): Microsoft's preliminary report blames a July Windows fix for the 12-13 Nov Exchange Online outage; over 80% of gateway servers stopped responding.
-- [The SEC moves to retire 'compensation actually paid'](https://kompositenews.com/policy/the-sec-moves-to-retire-compensation-actually-paid/): The SEC would replace 'compensation actually paid'; across 1,346 firms it differed from reported CEO pay by a median 37% in fiscal 2025, our analysis finds.
 
 ## About, standards and contact
 

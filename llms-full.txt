@@ -285,6 +285,73 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# Who Can Redeem USD1 at $1? After the Saturday Depeg, BitGo's Terms, KPMG's Reserve Reports and the Rules That Start 18 January
+
+URL: https://kompositenews.com/crypto/usd1-depeg-who-can-redeem-bitgo-reserves-genius-act/
+Section: Crypto
+By: Komposite News Staff
+Published: 2026-12-02T21:00:00Z
+Updated: 2026-12-02T21:00:00Z
+
+USD1 fell to 94 cents on Binance on Saturday 28 Nov. Only BitGo account holders can redeem it at $1, and the OCC's two-business-day rule starts 18 Jan 2027.
+
+USD1, the stablecoin sold under World Liberty Financial's brand, fell as low as 94 cents on Binance early on Saturday 28 November, even though its issuer's most recent reserve report showed assets covering every redeemable token. The gap is about access, not assets. Only BitGo account holders in good standing can redeem USD1 for dollars, those dollars move on business days, and the federal rule that will cap redemption at two business days does not apply until 18 January 2027.
+The 94-cent low was reported by Unchained and Crypto Briefing. CoinGecko's hourly price across exchanges bottomed at 96.05 cents at 07:00 UTC, 2am in New York, and was back above 99 cents within the hour.
+The selling did not start that weekend. By Komposite's count from BitGo's reports and CoinGecko's market data, USD1 supply fell from $3.87bn on 31 October to about $2.85bn at midnight UTC on 28 November, a drop of roughly $1bn, or 26 per cent, in four weeks when the coin's daily price on CoinGecko never closed below 99.6 cents. About $442m more has gone since, leaving roughly $2.41bn on the evening of 2 December. That is under half the $5.14bn BitGo reported on 17 February, the highest figure in any of its reports.
+Who can redeem USD1 for dollars
+USD1 is issued and redeemed by BitGo Bank & Trust, a national trust bank supervised by the Office of the Comptroller of the Currency (OCC). World Liberty Financial and an affiliate own the brand, according to the background section of BitGo's October reserve report. The same page says who can turn a token back into a dollar. Minting and redemption are open only to registered BitGo customers with an active account in "Good Standing", which means passing BitGo's identity, anti-money-laundering and sanctions checks. Anyone else can move USD1 between wallets but does "not have direct redemption rights" with BitGo.
+BitGo's public stablecoin terms put it the same way: a holder who is not an accountholder may not redeem with BitGo "unless and until" they become one. Even then, holders have a contractual claim, not a stake in the reserve. The October report says their rights do not amount to a security interest in any specific reserve asset.
+For customers, the clock runs on banking days. BitGo's minting and redemption terms, last updated on 25 March 2026, say a redemption counts as done when BitGo starts the dollar transfer, which it aims to do "typically within two business days" of a complete request, once compliance reviews are finished. BitGo accepts no liability for delays caused by payment rails, outages or the law. The low came on the Saturday after Thanksgiving. The first business day after it was Monday 30 November.
+Why a fully backed stablecoin can trade at 94 cents
+Analysis: a stablecoin stays at $1 because traders who can redeem at $1 buy it whenever it is cheaper. When that group is limited to one issuer's vetted customers, and their dollars cannot arrive before Monday, a holder selling on a Saturday morning sells to buyers who must carry the risk and the wait over the weekend. The discount prices that wait. It does not by itself show missing reserves, and nothing Komposite read shows a shortfall. The October report is the latest available, and it predates the weekend.
+Circle described the same mechanism in its April 2025 listing prospectus. When Silicon Valley Bank failed in March 2023 with more than $3bn of USDC reserves on deposit, USDC saw a "temporary price dislocation" on secondary markets "during the period when banks were closed", until the backlog of redemption requests cleared. USD1's weekend had no failed bank, but it had the same closed banks.
+What BitGo's monthly reserve reports show
+BitGo has published a reserve report for every month since April 2025. Crowe examined the reports through May 2026. KPMG has examined each one since June, under the American Institute of Certified Public Accountants' stablecoin reporting criteria. The reserve sits in two places: bank deposits in segregated accounts at US commercial banks, and shares of a government money market fund identified by CUSIP 31607A703.
+From BitGo's monthly USD1 reserve reports. Bank deposits include small balances held at BitGo itself on 31 January. On 31 October, reserve assets also covered 27.8 million tokens that were temporarily restricted and so not counted as redeemable. Shares are Komposite's arithmetic.Report dateRedeemable USD1Reserve assetsBank depositsGovernment money market fundDeposits as share of reserve
+31 Dec 2025$3.314bn$3.314bn$0.499bn$2.815bn15%
+31 Jan 2026$5.067bn$5.067bn$0.551bn$4.515bn11%
+31 Mar 2026$4.393bn$4.393bn$0.959bn$3.434bn22%
+30 Jun 2026$4.634bn$4.635bn$1.179bn$3.456bn25%
+30 Sep 2026$4.416bn$4.417bn$1.162bn$3.254bn26%
+31 Oct 2026$3.847bn$3.875bn$1.081bn$2.794bn28%
+The reserve has become more liquid as it has shrunk. Bank deposits made up 15 per cent of it at the end of 2025 and 28 per cent on 31 October, which leaves more cash on hand for a rush of redemptions. The cushion above $1 per token is thin by design. On 31 October, reserve assets exceeded redeemable and temporarily restricted tokens by $454,379, about 0.01 per cent. BitGo's terms promise $1 for each token, not more.
+KPMG signed its opinion on the October report on 24 November. The four reports before it were signed between the 24th and the 31st of the following month, so the November report, the first to cover the depeg, is likely in late December.
+Where the redeemed USD1 came from, by blockchain
+Supply on Ethereum and Solana has roughly halved since 31 October. Supply on BNB Smart Chain fell by about an eighth.
+31 October: tokens minted on each network, from BitGo's October reserve report. 2 December: total supply read by Komposite from the token contracts on Ethereum, BNB Smart Chain and Solana at about 21:55 UTC.NetworkUSD1 on 31 OctUSD1 on 2 DecChange
+Ethereum1,295.3m667.2m-48%
+BNB Smart Chain1,164.7m1,028.8m-12%
+Solana1,385.1m684.6m-51%
+Tron, Aptos, Tempo and Canton29.6mNot read
+These figures show where tokens were destroyed after redemption, not who redeemed them. A BitGo customer can collect tokens on one network and redeem them, and the report does not break redemptions down by customer.
+What changes when the GENIUS Act takes effect on 18 January 2027
+The GENIUS Act, signed on 18 July 2025, takes effect 18 months after enactment or 120 days after regulators issue final rules, whichever comes first. The OCC's final rule takes effect on 18 January 2027, Comptroller Jonathan Gould repeated in his written testimony to the House Financial Services Committee on 1 December. Komposite reported in October that the OCC finalised that rule and left reward programmes to case-by-case review. Its redemption section, 15.12, is the part the weekend tested.
+Komposite's comparison of BitGo's minting and redemption terms and public stablecoin terms with section 15.12 of the OCC's final GENIUS Act rule and section 4 of the GENIUS Act.QuestionUSD1 today, under BitGo's termsFrom 18 January 2027, under the GENIUS Act and the OCC rule
+Who can redeemBitGo customers in good standing onlyCustomers, subject to screening and onboarding that is not designed to delay them, including in times of stress
+How fastBitGo aims to start the transfer "typically within two business days"No later than two business days after the request
+Smallest amountNot stated in the public termsAny amount of one token or more
+FeesLinked from the additional terms to a page in BitGo's customer appAll purchase and redemption fees disclosed publicly in plain language, changed only on seven days' notice
+A rush of redemptionsNo trigger in BitGo's public termsNotice to the OCC within 24 hours if requests top 10% of supply in 24 hours
+Monthly reserve reportExamined by KPMGExamined by a registered accounting firm, and certified by the chief executive and finance chief
+Two changes matter most for a weekend like this one. The first is the deadline. Today "two business days" is BitGo's typical practice. From January it becomes a legal ceiling that only a regulator can extend. The second is onboarding. The rule starts the two-day clock once a customer has been onboarded, but only if the issuer's onboarding is designed not to "unduly delay" retail and other customers, including in times of stress. It does not give every wallet holder a redemption right. It does stop slow onboarding from serving as a gate.
+The 10 per cent trigger is close to what happened. Komposite's estimate from CoinGecko's hourly data puts the largest net fall in USD1 supply in any 24 hours at about 9.9 per cent, from 06:00 UTC on 28 November. The rule counts redemption requests, not net supply, so the figure is only an indication. The OCC dropped the automatic seven-day extension it had proposed for such rushes, saying in the rule's preamble that it could prove pro-cyclical and trigger runs. An issuer must now ask for more time, and the OCC can say no.
+What the OCC has said about USD1
+Gould's written testimony does not mention USD1. Asked about it at the hearing, he said the OCC would look into "that six-cent loss of peg" and described a "white label arrangement" with an issuer "that we currently supervise", Unchained reported. He gave no timetable. World Liberty's own trust bank, which received preliminary conditional approval from the OCC in August, is not yet the issuer, so BitGo's terms remain the ones that apply.
+The Financial Stability Board warned in October that stablecoins remain untested in a crisis. The USD1 weekend was a small test: the reserve was there, the redemption door was narrow, and it was shut until Monday.
+How to check USD1's backing yourself
+Open BitGo's USD1 reserve report page and read the newest report. Note B gives the reserve by type and Note C the surplus or deficit.
+Check the report dates. Each report covers two dates in the month, and the examination is signed weeks later.
+Compare the report's token count with live supply on Etherscan, BscScan and Solscan, using the contract addresses the report lists.
+Read BitGo's minting and redemption terms before assuming you can redeem. Holding the token does not make you a BitGo customer.
+From 18 January, look for the redemption policy the OCC rule requires, with its deadline, minimum amount, fees and a link to where holders redeem.
+Mistakes to avoid when reading a stablecoin depeg
+The first is reading the exchange price as a verdict on the reserve. A 6 per cent discount on one venue on a Saturday says more about who can redeem, and when, than about what the issuer holds. The second is the reverse: treating a clean October report as proof about late November. The reserve could only be confirmed for 28 November by the next report. The third is taking "redeemable 1:1", the phrase on World Liberty's USD1 page, to mean redeemable by anyone. Under BitGo's terms it means redeemable by BitGo's customers.
+The next dates to watch are the November reserve report, due by the pattern of past reports in late December, and 18 January, when the two-business-day limit becomes law for BitGo and every other OCC-supervised issuer. Treasury proposed a separate rule in August on who may issue and sell stablecoins in the US.
+Checked 2 December 2026 against BitGo's USD1 reserve reports from April 2025 to October 2026 (the October report examined by KPMG and signed 24 November), BitGo's minting and redemption terms, public stablecoin terms and additional terms, the GENIUS Act as enacted, the OCC's final GENIUS Act rule, Comptroller Gould's written testimony of 1 December, Circle's April 2025 prospectus, token supply read from the Ethereum, BNB Smart Chain and Solana contracts, and CoinGecko's hourly market data. Supply changes, reserve shares and the 24-hour estimate are Komposite's arithmetic. The Binance low and Gould's spoken remarks are as reported by Unchained and Crypto Briefing.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # Are Older Business Owners Really Behind on AI? Luzran's Perry Luzier Says Age Is Only Part of the Story
 
 URL: https://kompositenews.com/business/older-small-business-owners-ai-adoption-age-luzran-perry-luzier/
@@ -739,41 +806,3 @@ Start Time field of the closed record, still shown on 17 November10:0530h05m95.8
 Final status text and preliminary report16:2023h50m96.69%
 For customers' service credits the difference does not change the tier, by our arithmetic, though it changes the minutes counted, which Microsoft measures per user across a tenant. As we reported on Friday, customers have to claim those credits from Microsoft; they are not paid automatically.
 The report lists five repair items as completed, including guardrails "for traffic distribution to avoid cascading impact" and more monitoring, and says a "comprehensive list of repair items will be delivered as part of the final PIR" on 20 November, the date The Register also gave. 365Fanatic's summary says the report runs to seven pages. The final report is the next fixed date, five business days after Friday's end time.
-
----
-
-# The SEC moves to retire 'compensation actually paid'
-
-URL: https://kompositenews.com/policy/the-sec-moves-to-retire-compensation-actually-paid/
-Section: Policy
-By: Komposite News Staff
-Published: 2026-11-17T13:40:00Z
-Updated: 2026-11-17T13:40:00Z
-
-The SEC would replace 'compensation actually paid'; across 1,346 firms it differed from reported CEO pay by a median 37% in fiscal 2025, our analysis finds.
-
-The Securities and Exchange Commission has proposed scrapping "compensation actually paid", a pay measure that differed from reported chief executive pay by a median 37 per cent across 1,346 companies last year, by our analysis.
-The proposal, announced on Friday 13 November, would rewrite Item 402 of Regulation S-K, the rule that sets what goes in the pay section of proxy statements. The SEC said the rule was last comprehensively reformed in 2006. Chairman Paul Atkins said in a statement that "the rule has become bloated—reaching nearly the end of the alphabet in its internal organizational system" and that the changes "aim to reduce compliance burdens for companies while remaining faithful to the congressional mandate". Comments are open for 60 days after the proposal appears in the Federal Register; it had not appeared there as of Tuesday, by our check.
-What is "compensation actually paid"?
-It is the pay-versus-performance figure the SEC created in 2022 to meet a Dodd-Frank Act requirement. It adjusts the summary-table total by replacing the grant-date value of equity awards with their fair value at year-end and changes in that value, so it moves with the share price and can turn negative. Under the proposal, the fact sheet says, the measure would be replaced "with the total amount shown in the Earned Compensation Table", performance disclosure would be limited to cumulative shareholder return, and three years would be shown instead of five.
-Companies tag both numbers in their filings, so the gap can be measured. Komposite pulled the SEC's XBRL frames for the 2025 calendar-year period, matched each company's chief executive summary-table total with its compensation actually paid, and kept the 1,346 companies with both. The median company reported $4.40m in its summary table and $3.25m actually paid. Only about a quarter had the two within 10 per cent of each other. The 1,346 are the companies whose filings tag a single chief executive figure for the period, so the count covers most, not all, of the companies that file pay-versus-performance tables; 1,071 of them have fiscal years ending in December.
-Komposite's analysis of the chief executive figures that 1,346 companies tagged in their pay-versus-performance tables for fiscal years ending between June 2025 and May 2026, from the SEC's XBRL frames for summary-table total pay and compensation actually paid. Companies with more than one chief executive in the year, which tag each separately, are not in these frames. Medians: $4.40m reported, $3.25m actually paid. Some filers' tags contain obvious scale errors, which is why we use counts and medians rather than totals.How far 'actually paid' sat from the summary-table total, fiscal 2025CompaniesShare
-Within 10 per cent either way32223.9%
-More than 50 per cent apart56041.6%
-More than 100 per cent apart31923.7%
-'Actually paid' was negative1148.5%
-'Actually paid' higher than the summary table62746.6%
-'Actually paid' lower61345.5%
-Identical1067.9%
-The spread cuts both ways. Almost as many companies showed more pay actually paid as showed less, and 114 reported a negative figure, which happens when the value of earlier awards falls by more than the year's pay. Two numbers that move this differently, printed side by side, are what the proposal would collapse into one. The proposed Earned Compensation Table would count stock as earned when it vests and options when they are exercised, a third approach.
-What else would change?
-The list of disclosed executives would shrink. Named executive officers would be limited to the principal executive and principal financial officer, which the fact sheet says would cut the number "from typically five or more individuals to two officers in most circumstances". The threshold for itemising perquisites would rise fifteen-fold, and the guidance would lose its examples, "including security provided at an executive's personal residence or during personal travel".
-Komposite's summary of the SEC's fact sheet for Release 33-11455.ItemTodayAs proposed
-Named executive officersTypically five or morePrincipal executive and principal financial officer
-Main pay tablesSummary Compensation Table and othersGranted, Earned and Status of Equity Awards tables
-Pay versus performance'Compensation actually paid', five yearsEarned Compensation Table total, three years, shareholder return only
-Perquisite threshold$10,000$150,000 per executive
-Pay ratio median employeeAll employees worldwide, refreshed every three yearsUS full-time employees, every five years
-The narrative section would get shorter too. The Compensation Discussion and Analysis would have to cover three topics: the objectives of the pay programme in relation to strategy, the material elements of pay and how they are set, and, where applicable, whether the latest say-on-pay vote was considered. The current rule's list of 15 example topics would go. Tables of what executives would receive in hypothetical terminations or changes of control would be replaced by a qualitative description of the material terms, and director pay disclosure would become, in the fact sheet's words, "more principles-based".
-The proposal would also drop disclosure of risk-related pay policies and of equity grants made close to the release of material non-public information, and would let companies using long-form registration statements give pay data up to 120 days after year-end. The SEC has published the full proposing release.
-The proposal is the latest of several this year that pare back disclosure rules. Komposite reported in September on the SEC's plans to rescind the shareholder-proposal rule and to scrap the pay-to-play rule for investment advisers. The comment period, once the Federal Register prints the release, will run for 60 days from that date.
