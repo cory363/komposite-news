@@ -46,6 +46,7 @@
 
 ## Newest stories
 
+- [The FDIC Finished Its Stablecoin Rule by Moving to the OCC's Text: Five Changes From April, Two Differences That Remain and $250,000 of Insurance](https://kompositenews.com/policy/fdic-genius-act-final-rule-matches-occ-stablecoin-text/): The FDIC's final GENIUS Act rule takes effect 18 January 2027. It matches the OCC on yield, capital and the backstop, differs on run notice, and insures reserve deposits to the issuer only.
 - [OCC Letter 1199 Reopens Venture Funds to National Banks, but a Fund's Own Rules Decide Whether the Bank Can Take a Stake](https://kompositenews.com/fintech/occ-letter-1199-national-banks-venture-capital-funds/): The OCC said on 2 December that national banks may invest in venture capital funds and withdrew its 2021 warning. A fund must still restrict its activities or let the bank withdraw.
 - [Who Can Redeem USD1 at $1? After the Saturday Depeg, BitGo's Terms, KPMG's Reserve Reports and the Rules That Start 18 January](https://kompositenews.com/crypto/usd1-depeg-who-can-redeem-bitgo-reserves-genius-act/): USD1 fell to 94 cents on Binance on Saturday 28 Nov. Only BitGo account holders can redeem it at $1, and the OCC's two-business-day rule starts 18 Jan 2027.
 - [Are Older Business Owners Really Behind on AI? Luzran's Perry Luzier Says Age Is Only Part of the Story](https://kompositenews.com/business/older-small-business-owners-ai-adoption-age-luzran-perry-luzier/): Payment data shows Baby Boomer small business owners paying for AI at less than half the rate of Millennials. Luzran founder Perry Luzier says method matters more than age.
@@ -53,7 +54,6 @@
 - [Ramp AI Index vs the Census Bureau Survey: Why One Puts U.S. Business AI Use at 56.8 Per Cent and the Other at 25 Per Cent](https://kompositenews.com/ai/ramp-ai-index-vs-census-btos-business-ai-adoption/): Ramp's AI Index says 56.8% of businesses paid for AI in October 2026. The Census BTOS says 25.0%. How each measure works, and what the Super Intelligence rename did.
 - [Every Nvidia Nemotron 3 and 3.5 Model Since December 2025: Parameters, Context Length, Licence and the Benchmarks Nvidia Published](https://kompositenews.com/ai/nvidia-nemotron-3-and-3-5-models-parameters-licences-benchmarks/): Nvidia's Nemotron 3 and 3.5 releases from Dec 2025 to Nov 2026: parameters, context, licence and benchmarks. Every release since Ultra in June uses OpenMDW 1.1.
 - [Every Item 1.05 Cybersecurity 8-K Filed in 2026: 18 Companies, Days From Discovery to Filing and the Amendments](https://kompositenews.com/cybersecurity/item-1-05-cybersecurity-8-k-filings-2026/): 18 companies filed Item 1.05 cyber 8-Ks in 2026 to 26 Nov. Median 9.5 days from detection to filing, 12 in health care, only 2 reported a material hit to results.
-- [Chase blames a bug, and the outage rule counts bugs](https://kompositenews.com/fintech/chase-blames-a-bug-and-the-outage-rule-counts-bugs/): Chase blamed a bug in on-premise hardware for its 16 Nov outage; the 2021 bank notice rule covers incidents 'from whatever cause', with 36 hours to report.
 
 ## About, standards and contact
 
