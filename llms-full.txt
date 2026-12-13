@@ -285,6 +285,46 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# Affirm Bank Gets FDIC Deposit Insurance 321 Days After It Applied, With a $350 Million Capital Floor and 15 Conditions to OneMain's 20
+
+URL: https://kompositenews.com/fintech/affirm-bank-fdic-approval-321-days-conditions-onemain/
+Section: Fintech
+By: Komposite News Staff
+Published: 2026-12-13T17:00:00Z
+Updated: 2026-12-13T17:00:00Z
+
+The FDIC approved Affirm Bank on 10 December with $350 million of paid-in capital and a 15 percent leverage ratio. OneMain's order of 17 November had $341 million, the same ratio and 20 conditions.
+
+The FDIC board approved deposit insurance for Affirm Bank on 10 December, 321 days after the application arrived on 23 January. The order requires $350 million of paid-in capital and a leverage ratio of at least 15 percent, the same ratio it set for OneMain Bank 23 days earlier, but it carries 15 conditions to OneMain's 20 and does not name the Community Reinvestment Act.
+The FDIC's press release calls Affirm Bank a Nevada-chartered thrift company and likens the charter to an industrial loan company. It will be a wholly owned subsidiary of Affirm Holdings, the Nasdaq-listed buy-now-pay-later company. The application was received on 23 January 2026, according to the FDIC's list of pending applications, current to 8 December. The day count is Komposite's. The order and statement are dated 10 December.
+What will Affirm Bank be allowed to do?
+According to the FDIC's statement, it will make unsecured consumer instalment loans and buy-now-pay-later loans nationwide, online, to prime and subprime borrowers. It will have no physical locations. It will issue virtual card numbers that pay a merchant after a consumer takes a loan, and it will offer negotiable order of withdrawal (NOW) accounts through a website and a mobile app. A majority of its directors must be independent of Affirm Holdings. The parent will sign a Capital and Liquidity Maintenance Agreement and a Parent Company Agreement, the second of which gives the FDIC reporting and examination rights over a parent that is not under consolidated federal bank supervision.
+How do the Affirm and OneMain orders compare?
+The FDIC approved OneMain Bank on 17 November, a Utah industrial bank for a consumer finance company that makes personal loans, car loans and credit cards. The two orders read as cousins. Both start from initial paid-in capital of more than $340 million, both hold the bank to a 15 percent leverage ratio, both require the same two parent agreements, both bar changes to the board or senior officers for three years without the FDIC's written non-objection and both lapse if insurance has not taken effect within 12 months.
+Sources: the FDIC's Affirm Bank order and statement and OneMain Bank order and statement. Condition counts and the side-by-side are Komposite's.TermAffirm Bank, order of 10 DecemberOneMain Bank, order of 17 November
+Charter and homeNevada thrift company, HendersonUtah industrial bank, West Valley City
+Initial paid-in capitalNot less than $350,000,000Not less than $341,000,000
+Leverage ratioAt least 15%At least 15%
+Parent agreementsCapital and Liquidity Maintenance Agreement and Parent Company Agreement with the FDICThe same two agreements, signed by two parent companies
+What it will lendUnsecured consumer instalment and buy-now-pay-later loans nationwide, online, to prime and subprime borrowers, plus virtual cards and NOW accountsUnsecured personal, auto-secured and auto purchase loans and credit cards, funded by brokered deposits and a nominal amount of retail savings. Most loans sold to OneMain within two days
+Conditions in the order1520
+Community Reinvestment Act planNot named in the orderCondition: a CRA strategic plan approved by the FDIC before opening
+Conditions on dealings with the parentA condition that the parts of the loan purchase agreement covering the required reserve account cannot change without FDIC approvalIndependent third-party valuation of the initial loan transfer and a market-terms analysis of the sale and service agreements
+Other terms12-month expiry, Nevada approval needed, pre-opening visit12-month expiry, Utah approval needed, pre-opening visit, compliance with a 2023 CFPB consent order on add-on products
+The differences follow the businesses. OneMain's bank will sell most of the loans it originates to OneMain within two days and will take on loans from OneMain when it opens, so the FDIC asked for a third-party valuation of the loans moving in and a review of whether the sale and service agreements are on market terms. It also required the bank and its affiliates to follow a 2023 consent order from the Consumer Financial Protection Bureau on add-on products if the bank finances them. Affirm's order has a narrower safeguard around the same relationship. Condition 9 bars the bank or any other party from ending or changing the parts of its Intercompany Loan Purchase and Sale Agreement that relate to the required reserve account without the FDIC's approval.
+What does a 15 percent leverage ratio on $350 million allow?
+The leverage ratio is defined in the FDIC's capital regulations, 12 CFR part 324, as tier 1 capital divided by average total assets. If all $350 million counted as tier 1 capital on opening day, a 15 percent floor would let the bank carry about $2.3 billion of average assets (350 divided by 0.15). That is Komposite's arithmetic and it ignores retained earnings, losses and any later capital from the parent. OneMain's $341 million gives about $2.27 billion on the same assumption.
+Set that against Affirm's size. In its 10-Q for the quarter ended 30 September, Affirm said it bought $11.8 billion of loans from its originating bank partners in the three months, up from $8.7 billion a year earlier, and directly originated $2.7 billion, up from $1.9 billion. Its shareholder letter reported gross merchandise volume of $14.4 billion for the quarter and funding capacity of $31.7 billion. On those figures, the bank's opening-day balance sheet limit would be about a fifth of one quarter's partner purchases. The documents do not say how much of its lending Affirm will move to the bank, or when.
+What the objectors asked for, and what the order says
+The application drew opposition. In a letter of 25 February, the Bank Policy Institute and the Independent Community Bankers of America said the FDIC should not insure any industrial bank applicant until Congress closes the exemption that lets a commercial parent own an insured bank without consolidated supervision. The National Community Reinvestment Coalition wrote on the same day that the application's assessment area covered only the Las Vegas-Henderson-North Las Vegas metro area for a bank that would operate nationally, and asked the FDIC to reject it unless Affirm strengthened its plan.
+The FDIC approved without a condition that names a Community Reinvestment Act plan. Its statement says the bank's plans "appear to satisfy the convenience and needs of the community", the statutory factor, and finds no undue risk to the Deposit Insurance Fund. OneMain's order does have a CRA condition. The documents do not show whether the FDIC dealt with the point in the written agreements it requires, which are not part of the order.
+What has to happen before Affirm Bank opens
+Insurance does not take effect until Nevada grants the charter and approves the bank, the FDIC has completed a pre-opening visit with satisfactory findings and the bank has met the order's other conditions. If insurance is not effective within 12 months of 10 December, the approval lapses unless the FDIC extends it. The bank must also tell the FDIC within 15 days if it breaches any risk limit in its business plan. Affirm's 10-Q lists the plan for Affirm Bank and "the benefits and timing thereof" among its forward-looking statements. Komposite wrote in September about Chime buying the bank it was renting. The 10 December order is the other route, a new charter built with the parent's capital and the FDIC's conditions attached.
+Checked 13 December 2026 against the FDIC's press releases of 10 December (Affirm Bank) and 17 November (OneMain Bank), the FDIC Order and Statement for each bank, the FDIC's summary of new deposit insurance applications (current to 8 December 2026), Affirm Holdings' 10-Q for the quarter ended 30 September 2026 and its shareholder letter for the same quarter, and the BPI and ICBA and NCRC comment letters of 25 February 2026. The comparison table, the 321-day count and the leverage arithmetic are Komposite's.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # The FDIC Finished Its Stablecoin Rule by Moving to the OCC's Text: Five Changes From April, Two Differences That Remain and $250,000 of Insurance
 
 URL: https://kompositenews.com/policy/fdic-genius-act-final-rule-matches-occ-stablecoin-text/
@@ -734,87 +774,4 @@ Mistakes to avoid when comparing Nemotron releases
 Do not read "30B-A3B" as a 30 billion-parameter dense model. The first number is total parameters and the second is active per token. Do not assume a quantised copy, such as an NVFP4 or 2-bit GGUF file, scores like the full-precision model. Bolt 74B's card shows its 24GB version below the BF16 version on most rows. And do not date a model by its repository. The Nano 30B repository was created on 4 December 2025, eleven days before the release date its card gives.
 The newest entry, Rerank 1B, has been downloadable since 13 November, and its card gives a release date of 30 November, the next date on Nvidia's own Nemotron calendar.
 Checked 28 November 2026 against the Hugging Face model cards linked in the first table, the NVIDIA Nemotron Open Model License (version of 15 December 2025) and the OpenMDW 1.1 licence. The licence count by release and the cross-card score comparison are Komposite's.
-AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
-
----
-
-# Every Item 1.05 Cybersecurity 8-K Filed in 2026: 18 Companies, Days From Discovery to Filing and the Amendments
-
-URL: https://kompositenews.com/cybersecurity/item-1-05-cybersecurity-8-k-filings-2026/
-Section: Cybersecurity
-By: Komposite News Staff
-Published: 2026-11-26T22:00:00Z
-Updated: 2026-11-26T22:00:00Z
-
-18 companies filed Item 1.05 cyber 8-Ks in 2026 to 26 Nov. Median 9.5 days from detection to filing, 12 in health care, only 2 reported a material hit to results.
-
-Eighteen companies that report to the SEC have filed an Item 1.05 cybersecurity 8-K in 2026, the SEC form for a cyber incident a company has judged material, and where a filing dates the discovery, the median gap from detecting the incident to filing was nine and a half days. Twelve of the 18 are in health care or medical devices. Only Stryker and Boston Scientific said the incident had hit, or was likely to hit, their financial results. Nine said it was not likely to have a material financial impact at all, and seven had not yet worked it out when they filed.
-The count is Komposite's, built from EDGAR full-text search and each company's own EDGAR filing list, with every filing read. No Item 1.05 report has been filed since Park Dental Partners updated its August incident on 13 October. Quest Diagnostics, which said on 22 October that an unauthorised party had reached patient records, used Item 8.01 instead and has filed nothing further on it.
-The 18 companies that reported a material cyber incident in 2026
-The SEC rule adopted in July 2023 requires a company to describe a material incident's nature, scope and timing, and its material or reasonably likely material impact. Most companies have had to comply since 18 December 2023, and smaller reporting companies since 15 June 2024. The record below lists the 2026 reports in the order they were filed.
-Every 8-K and 8-K/A filed under Item 1.05 between 1 January and 26 November 2026, from EDGAR full-text search and each company's EDGAR filing list. "Found" is the detection date the filing gives. "Days" is calendar days from that date to the Item 1.05 filing, Komposite's arithmetic, left blank where the filing gives no day. Wytec International also filed an 8-K/A in February for an August 2025 incident and is not counted.CompanyWhat the filing describesFoundItem 1.05 filedDaysOther filings on the incident
-UFP TechnologiesUnauthorised access hit billing and label systems, and some files were takenAbout 14 Feb24 Feb10None
-Trio-Tech InternationalRansomware encrypted files at a Singapore subsidiary11 Mar20 Mar9None
-CareCloudAn intruder reached one of six health-record environments for about eight hours16 Mar27 Mar11None
-Bitcoin DepotSettlement-account credentials taken and about 50.9 bitcoin moved out23 Mar8 Apr16None
-StrykerGlobal disruption to its Microsoft environment11 Mar9 Apr, by 8-K/A29Item 8.01 report on 11 Mar
-West Pharmaceutical ServicesData taken and systems encrypted, operations disrupted worldwide4 May11 May78-K/A on 20 May
-CB Financial ServicesCustomer data handled in an unauthorised AI application5 May11 May6None
-The Oncology Institute (now Starling Oncology)A software vendor's breach reached company systems20 May (vendor's notice)22 May2Item 7.01 report on 6 Nov 2025
-iRhythmData taken from third-party-hosted applications after social engineering, then a payment demand8 Jun15 Jun7None
-8x8An attacker used a Klue integration with its Salesforce system to take customer data13 Jun23 Jun10None
-River FinancialRansomware across part of its server environment19 Jun25 Jun6Four 8-K/As, 6 to 30 Jul
-AdaptHealthA contractor's session hijacked by social engineering, patient data takenNot given2 JulNone
-NavientRansomware at an outside law firm holding borrower data8 Jun2 Jul24None
-AmgenData, including patient health information, taken from third-party cloud environmentsJuly, no day given31 JulNone
-Nutex HealthData taken from its servers, and the attacker threatened to post itNot given31 AugItem 8.01 report on 24 Aug, update on 10 Sep
-Park Dental PartnersUnauthorised access to its network, patient data acquired28 Aug1 Sep4Second Item 1.05 report on 13 Oct
-Boston ScientificA network outage disrupted manufacturing and order shipping25 Aug8 Sep14Item 8.01 report on 26 Aug
-Astrana HealthCallers spoofed the company's phone number to get into its systemsNot given23 SepNone
-How long companies took from detection to an Item 1.05 filing
-Fourteen filings give a detection date. Measured from that date, the fastest was The Oncology Institute, two days after a vendor's administrator told it the breach had reached its systems. The slowest were Stryker at 29 days and Navient at 24. Navient's delay has a plain explanation in its filing: the ransomware hit a law firm it uses, and Navient judged the matter material three weeks after it learned of it.
-The deadline does not run from detection. The rule gives a company four business days from the date it decides an incident is material, and tells it to make that decision without unreasonable delay. Ten filings state that decision date, and all ten met the four-day clock, most with two days to spare.
-The ten 2026 filers that state the date they decided the incident was material. Business days exclude weekends and federal holidays, Komposite's count. The SEC's rule allows four business days from that decision.CompanyDate it judged the incident materialItem 1.05 filedBusiness days
-Trio-Tech International18 Mar, when the incident escalated20 Mar2
-CareCloud24 Mar27 Mar3
-Bitcoin Depot6 Apr8 Apr2
-West Pharmaceutical Services7 May11 May2
-CB Financial Services7 May11 May2
-iRhythm10 Jun15 Jun3
-AdaptHealth27 Jun (a Saturday)2 Jul4
-Navient29 Jun2 Jul3
-Amgen29 Jul31 Jul2
-Astrana Health22 Sep23 Sep1
-Analysis: the rule's real pressure point is the materiality decision, which companies control and mostly do not date. Eight of the 18 filings give no date for it. Nothing in the rule makes them, so a reader cannot tell from those filings whether a decision came the day after detection or three weeks later.
-Most filers said the incident would not hurt their finances
-Half the 2026 filers called an incident material while saying it was not likely to have a material financial impact. That is not a contradiction under the rule. The SEC wrote in its adopting release that companies should weigh qualitative factors, and named harm to reputation, customer relationships and the possibility of litigation or regulatory action. iRhythm said it judged its incident material in light of the volume of potentially affected data. Amgen gave the same reason, citing the volume of files taken from cloud environments run by third parties.
-Komposite's reading of each company's first Item 1.05 filing (Stryker's 8-K/A). West Pharmaceutical's amendment later said the attack was not reasonably likely to materially affect its 2026 guidance.What the filing said about moneyCompaniesCount
-Results were, or are likely to be, materially hitStryker (first quarter of 2026), Boston Scientific (third quarter and full year)2
-Not reasonably likely, or not expected, to have a material financial impactUFP Technologies, CareCloud, Bitcoin Depot, CB Financial Services, iRhythm, 8x8, Navient, Amgen, Astrana Health9
-Financial impact not yet determined when it filedTrio-Tech, West Pharmaceutical, The Oncology Institute, River Financial, AdaptHealth, Nutex Health, Park Dental Partners7
-The two companies that did report a hit to results are the largest operational disruptions in the set. Stryker's amendment said the incident had a material impact on its operations and on its first-quarter results, but not on its full-year guidance. Its first-quarter release showed organic sales growth of 2.4 per cent, against full-year guidance of 8.0 to 9.5 per cent that it kept. Boston Scientific said in its 8 September filing that it was unlikely to meet its guidance. Its third-quarter release reported net sales of $5.138bn, up 1.5 per cent, after growth of 7.5 per cent in the second quarter. Neither company has put a dollar figure on its incident, and Boston Scientific's 10-Q filed on 2 November still lists the incident among its risks.
-Four companies reported under another item first
-In May 2024 the director of the SEC's Division of Corporation Finance, Erik Gerding, asked companies to use a different item, such as Item 8.01, for incidents that were immaterial or not yet assessed. If such an incident is later judged material, the statement says, an Item 1.05 report should follow within four business days of that decision.
-Four of this year's filers followed that path. Stryker reported its incident under Item 8.01 on the day it found it and moved it to Item 1.05 by amendment 29 days later. Boston Scientific's 8.01 report came a day after detection and its Item 1.05 report 13 days after that. Nutex Health said in its 24 August 8.01 report that it did not believe the incident was likely to have a material impact. Seven days later it filed under Item 1.05, and that filing referred to litigation over the breach. The Oncology Institute first described its vendor's incident in an Item 7.01 report in November 2025, six months before its Item 1.05 filing.
-Health care companies filed most of this year's reports
-Twelve of the 18 are health care providers, medical device makers, drug makers or health software firms: UFP Technologies, CareCloud, Stryker, West Pharmaceutical, The Oncology Institute, iRhythm, AdaptHealth, Amgen, Nutex, Park Dental, Boston Scientific and Astrana. Four are in finance (two banks, the loan servicer Navient and the bitcoin ATM operator Bitcoin Depot) and two are technology companies. Komposite reported in October that Quest Diagnostics' patient records were reached through its ordering portal, the same pattern outside the Item 1.05 list.
-The way in was often someone else's system. Six filings trace the incident to a vendor, contractor, law firm, integration or third-party cloud: The Oncology Institute, iRhythm, 8x8, AdaptHealth, Navient and Amgen. Three describe social engineering, including Astrana's account of callers who spoofed the company's main phone number. CB Financial Services stands apart. Its bank subsidiary found that non-public customer information, including Social Security numbers, had been handled in an unauthorised AI-based software application. No attacker is named, and the bank said there was no disruption to its operations.
-Item 1.05 filings by year since the rule took effect
-By our count, 2026 has already produced more original Item 1.05 reports than all of 2025, though from fewer companies than 2024. Analysis: the fall after 2024 matches the timing of the May 2024 staff statement, which discouraged using Item 1.05 for incidents not yet judged material.
-Komposite's count from EDGAR full-text search for "Item 1.05" and "Material Cybersecurity Incidents" in 8-K and 8-K/A filings, keeping those EDGAR tags with Item 1.05. Full-text search can miss a filing whose text is not indexed, so treat these as floors.Year filedOriginal Item 1.05 8-KsCompaniesItem 1.05 amendments (8-K/A)
-2023 (from 18 December)221
-2024242414
-202515144
-2026, to 26 November1817, plus Stryker by amendment7
-Amendments are rarer than the rule implies. Its Instruction 2 requires an amended 8-K once information that was missing at filing becomes known. Seven of this year's filers said some impact was not yet determined. Apart from Stryker, whose amendment was its first Item 1.05 report, only West Pharmaceutical and River Financial have filed Item 1.05 amendments so far, River four times in July. Its last amendment still had not said whether the incident was material. Nutex and Park Dental updated through a press release and a second 8-K instead.
-How to check a company's cyber filings on EDGAR
-Open EDGAR full-text search and search the exact phrase "Item 1.05" with the form type set to 8-K, which also returns 8-K/A amendments.
-Run the company name a second time with "cybersecurity incident" and no item filter, to catch Item 8.01 and 7.01 reports filed before or instead of an Item 1.05 report.
-In each filing, note three dates: when the incident was found, when the company judged it material, and when it filed.
-Check the company's filing list for 8-K/A amendments and for the next 10-Q, which may describe costs the 8-K left out.
-Mistakes to avoid when reading Item 1.05 filings
-The first is reading "material" as a statement about money. Most 2026 filers used the item while saying their finances were not likely to be materially affected. The second is measuring the deadline from the breach. It runs from the materiality decision, which many filings do not date. The third is treating the Item 1.05 list as the full record of serious incidents. Quest's patient-record breach and every 8.01-only disclosure sit outside it. Banks also answer to a separate regime: Komposite explained in November how the bank incident notice rule gives a bank 36 hours to tell its regulator.
-Whether the SEC will keep the rule
-Item 1.05 is unchanged, but it is under review. A joint petition filed in 2025 asks the SEC to rescind it. In January the SEC chairman, Paul Atkins, directed a review of Regulation S-K, aimed at dropping requirements that elicit immaterial information, and opened file CLL-15 for comment. In a 2 October letter to that file, the wireless trade group CTIA asked the SEC to rescind the Item 1.05 requirement, arguing that its narrow delay allowance for national security does not fit the way the FBI coordinates incident responses. Komposite found no SEC proposal to change it. Until it does, the next test of the four-day clock is the next company to decide an incident is material, and Quest Diagnostics is the most recent large disclosure still filed under Item 8.01.
-Checked 26 November 2026 against every Item 1.05 8-K and 8-K/A filed in 2026 and linked above, the Item 8.01 reports from Stryker, Boston Scientific, Nutex Health and Quest Diagnostics, the Stryker and Boston Scientific earnings releases, the SEC's adopting release, the May 2024 Corporation Finance statement, the January 2026 Regulation S-K statement, petition file 4-856 and the CTIA letter. Day counts, the impact grouping, the sector count and the yearly totals are Komposite's arithmetic.
 AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
