@@ -285,6 +285,62 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# The SEC's Short-Selling Rewrite Would End Form SHO, Publish Only Totals on Securities Loans and Start Loan Reporting in 2029 at the Earliest, for an Estimated $1.2 Billion Saved
+
+URL: https://kompositenews.com/markets/sec-short-selling-rewrite-form-sho-securities-loans-2029/
+Section: Markets
+By: Komposite News Staff
+Published: 2026-12-17T20:00:00Z
+Updated: 2026-12-17T20:00:00Z
+
+The SEC proposed on 11 December to rescind Form SHO and to limit Rule 10c-1a securities loan data to aggregates. Its estimates: $1.2 billion saved up front under 10c-1a, $70 million of cost under 13f-2, and loan reporting from 2029 at the earliest.
+
+The SEC proposed on 11 December to rescind Form SHO and to cut Rule 10c-1a, its 2023 securities lending rule, down to published totals. By the agency's own estimate the lending change alone saves about $1.2 billion up front and $549 million a year, and the cost of less transparency is not put in dollars.
+The two proposals are File S7-2026-43, which would replace Rule 13f-2 and Form SHO, and File S7-2026-44, which would amend Rule 10c-1a. The SEC adopted both rules on 13 October 2023. A federal appeals court sent both back in August 2025, without striking them down, so the agency could weigh their combined economic cost. The short position release runs 230 pages and the securities loan release 259. The Federal Register printed the securities loan proposal on 16 December and the short position proposal on 17 December, and comments on both are due by 16 February 2027.
+What would the public see instead?
+Less about who is short and how fast, and more about how much stock is short and how often. Under Rule 13f-2 as adopted, institutional managers over a threshold would report each month on Form SHO, and the SEC would publish aggregates about a month later, including each day's net activity. The proposal moves the job to broker-dealers and to FINRA, the only national securities association registered today. The SEC says the change uses the machinery that already collects short interest twice a month under FINRA Rule 4560.
+Sources: the SEC's Release 34-107135 and Release 34-107136, and the eCFR text of Rule 13f-2 and Rule 10c-1a as of 10 December 2026. Komposite built the side-by-side.What the public seesToday's rules, as adopted in 2023The 11 December proposals
+Short positionsThe SEC publishes, about a month after month-end, each stock's aggregate short position held by institutional managers that cross a reporting threshold ($10 million or 2.5 percent of shares outstanding for reporting companies, $500,000 for others)FINRA publishes twice a month, for every equity security, the aggregate short position in managers' accounts, with no threshold, plus the prior figure, the change in shares and percent, average daily volume and days to cover
+Daily short activityNet daily purchases or sales by those managers, aggregated, from Form SHO Information Table 2Dropped. Form SHO is rescinded
+Who filesInstitutional investment managers, on Form SHO within 14 days of month-endBroker-dealers, to FINRA, within two business days of the reporting settlement date
+Securities loans, loan by loanFINRA would publish each loan's data elements the morning after it is made, with the loan amount held back until the twentieth business dayNo loan-level data. Dropped
+Securities loans, aggregatesAggregate activity and distribution of loan rates for each security, dailyTicker plus a high, mid and low volume-weighted metric across loans outstanding, grouped by borrower type, by the end of the next business day
+Who reports loansAny covered person that agrees to a loan, or a reporting agent for itOnly broker-dealers that are members of a national securities association (FINRA, today), settled loans only. Reporting agents eliminated
+Two things stand out in the table. The proposed short position data would be broader than today's, since the proposal drops the reporting thresholds, which the release says would add some noise. And the securities loan data would be narrower: no loan-level lines, no loan amounts, only a ticker and three volume-weighted rate points by borrower type. The release's reason is that loan-by-loan data "may indicate the initiation of a short position", in the words of market participants it cites. It names a May 2026 SIFMA letter as the source of several changes, including next-day reporting and settled loans only.
+Is this a new idea?
+No, and the release says so. When the SEC adopted Rule 13f-2 in 2023 it considered having FINRA collect and publish the short interest of managers separately from everyone else's, and set the idea aside. Its 2023 reasoning, as the new release restates it, was that the managers' positions would overlap heavily with total short interest and that the approach would reveal less about how concentrated large positions were, though it would likely be cheaper. The new release says that alternative "should be reconsidered", citing the court's remand, continuing complaints from market participants and a presidential memorandum of January 2025 that directed agencies to consider postponing rules not yet in effect. The trade is the one the 2023 release already described: less visibility into large positions in return for lower cost.
+What do the SEC's numbers say?
+That the savings sit almost entirely in securities lending. Rule 10c-1a would save $1.226 billion in one-time costs and $549 million a year across 1,294 entity roles, with broker-dealers acting as lenders or borrowers accounting for 47 percent of both totals by Komposite's arithmetic ($579.8 million of the one-time figure, $260.9 million of the annual). Present value of the savings over ten years is $6.0 billion at a 3 percent discount rate and $5.2 billion at 7 percent.
+Sources: Tables 3 and 4 of Release 34-107136, and Tables AMBAC 1, 2 and 3 of Release 34-107135. The SEC says it cannot practicably monetize the loss of transparency under Rule 10c-1a.The SEC's own estimate (2026 dollars)Rule 10c-1a, securities loansRule 13f-2, short positions
+One-time savings$1.226 billion$5.0 million to $19.8 million
+Annual savings$549 million$25.4 million to $100.5 million
+One-time costNone monetized$70.1 million
+Annual costNone monetized$2.13 million
+Present value of savings over 10 years, 7 percent$5.2 billion$165 million to $653 million (table)
+Entities counted1,294 roles across five entity types252 to 1,000 managers saving, 3,247 broker-dealers paying
+Rule 13f-2 runs the other way at the start. The release counts $70.1 million of one-time cost against at most $19.8 million of one-time savings, because it assumes managers had already spent about 85 percent of what Form SHO required before the SEC exempted them a week before the first report was due. The largest line is a one-time assessment by each of 3,247 broker-dealers of whether it has manager customers with short positions: $19,000 each, or $61.7 million, 88 percent of the one-time total by Komposite's arithmetic. Annual savings then run between $25.4 million and $100.5 million against $2.13 million of annual cost. Komposite's undiscounted payback: between about six months, on the high savings case, and 2.8 years on the low one.
+Two cautions about the numbers. The tables are rule by rule. The releases describe the combined effect on transparency in words and say adopting both would have a "cumulative effect" in reducing the risk of revealing short sellers' identities and strategies, which is the question the court sent back. And the short position release gives two sets of present values for its benefits: $225 million to $890 million at 3 percent in the text, $200 million to $791 million in Table AMBAC 3. The tables are the ones used in the money table above.
+What does the SEC say it would give up?
+The lending release is open about it. Securities loans matter to short sellers because, in the release's description, the main reason for a wholesale loan is to settle a customer's short sale, when a broker-dealer has no shares of its own to deliver. Publishing only aggregates, the release says, would reduce customers' ability to benchmark loan terms and ease competitive pressure on broker-dealers, which may leave borrowing costs higher than the 2023 rule would have. Higher borrowing costs make shorting dearer, and the release says that may slow the point at which negative information reaches prices. It expects the effect to concentrate in hard-to-borrow stocks and in stocks where borrowing costs vary widely.
+Narrowing the rule to certain equity securities also takes fixed-income securities lending out of it. The release says that reduces transparency in that market and may raise financing costs for banks, by an amount it calls likely small next to the other drivers of bank funding costs. Among the five alternatives it weighs, the first would add loan volume to the published rates: shares on loan and the number of loans behind each rate band, after a lag of at least ten business days. The release says that would help readers judge whether a rate rests on many loans or a handful, since non-cash-collateralized wholesale loans are far fewer than cash-collateralized ones and thin categories swing on sampling variation alone. It lists the cost as a higher risk of leaking short sellers' strategies, plus extra work for FINRA.
+When would any of it start?
+Later than the schedule now in force. Both rules sit under temporary exemptions the SEC issued on 3 December 2025: Rule 13f-2 and Form SHO until 2 January 2028, and Rule 10c-1a reporting until 28 September 2028 with public data from 29 March 2029.
+Sources: the 3 December 2025 order as published in the Federal Register, and Part II.G of Release 34-107136. The 1 April 2027 effective date is Komposite's assumption, chosen only to show how the proposed clock runs.MilestoneRule 10c-1aRule 13f-2
+Adopted 13 October 2023, first reports due2 January 2026, public data 2 April 2026Compliance from 2 January 2025, first Form SHO reports due 14 February 2025
+After the Fifth Circuit remand and the 3 December 2025 orderReporting 28 September 2028, public data 29 March 20292 January 2028
+Proposed schedule, listed stocksFINRA rules proposed 4 months after a final rule takes effect, effective within 12 months, reporting at 24 months, public data within 90 days afterNo compliance date in the rule text
+Proposed schedule, over-the-counter stocks16, 24 and 36 months, public data within 90 days afterNot applicable
+Komposite illustration: final rule effective 1 April 2027Listed-stock reporting from 2 April 2029, public data by 1 July 2029. OTC reporting April 2030Not computed
+The proposed lending clock starts at the effective date of a final rule, not at a calendar date. For listed stocks, covered persons would report on the first business day 24 months after it. A final rule would have had to take effect by 28 September 2026 to make the current reporting date, and that date has passed. Comments close on 16 February 2027, and a final rule would come after the SEC weighs them. On that arithmetic, which is Komposite's, listed-stock loan reporting lands in 2029 at the earliest and over-the-counter reporting a year after it. The short position release proposes no compliance date in its rule text, and the existing exemption date of 2 January 2028 stays in place until the SEC acts.
+What stays open?
+Whether the lighter rules would still do what Congress asked. The Dodd-Frank Act told the SEC to make short sale data public at least monthly, and the 2023 rule was the SEC's answer. The proposed version meets the monthly test on its face, with data twice a month, but only for positions in managers' accounts. The securities loan rule rests on a different Dodd-Frank section, and the release says reporting by FINRA-member broker-dealers should capture "the vast majority of loans of equity securities".
+The short position release asks whether managers, or customers generally, should have to identify themselves to their broker-dealers, a question that matters because the report depends on a broker-dealer knowing which accounts belong to managers. It also asks whether a safe harbor should protect a broker-dealer that uses best efforts to identify them, whether two business days is enough time to report, and whether one year of retained history is enough.
+The date to watch is 16 February 2027, when comments on both proposals are due. Another SEC proposal, the executive pay disclosure rewrite that Komposite reported on 17 November, is already open for comment until 19 January 2027.
+Checked 17 December 2026 against the SEC's proposing releases 34-107135 (File S7-2026-43, RIN 3235-AN72) and 34-107136 (File S7-2026-44, RIN 3235-AN73) of 11 December 2026, the SEC rule pages for both files, the Federal Register notices of both proposals (2026-25606 of 16 December and 2026-25756 of 17 December), the Federal Register copy of the Commission's order of 3 December 2025, the eCFR text of 17 CFR 240.13f-2 and 240.10c-1a as of 10 December 2026 and the SEC rulemaking activity list. The side-by-side tables, the shares and the payback arithmetic and the illustrative 1 April 2027 effective date are Komposite's. The SEC fact sheets and FINRA's SLATE rules were not read for this story.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # The Final Bank Capital Rule Raises Requirements 0.4 Percent at the Largest Holding Companies and Cuts Them 6.7 to 9.2 Percent for Banks on the Standardised Approach, Before an Unrealised-Loss Offset
 
 URL: https://kompositenews.com/markets/bank-capital-final-rule-largest-holding-companies-up-0-4-per-cent/
@@ -681,65 +737,4 @@ Mistakes to avoid when reading ESMA's MiCA register
 The first is treating the country count as a measure of crypto activity. Germany's total is mostly bank notices, and Malta's 24 entries include several of the largest exchanges. The second is reading the Article 63 column as complete, because twelve regulators have not filled it in. The third is assuming the file is final. ESMA calls it an interim register and said on its MiCA page that the CSV files would be integrated into its IT systems in mid-2026. In late November they are still CSV files, updated weekly, and they carry entry dates as late as 7 December. The fourth is reading a missing name as a ban. A firm can serve EU clients through a group company with a different legal name, so check the LEI and the group before concluding that a brand has no licence.
 The next entries already in the file take effect on 3 and 7 December, both German cooperative banks. The bigger change to watch is a Polish law that would let the KNF license firms at home, which three vetoes have so far blocked.
 Checked 28 November 2026 against ESMA's CASPS.csv (updated to 24 November) and NCASP.csv (updated to 23 November), ESMA's register field descriptions, its list of grandfathering periods under Article 143(3), its December 2024 statement on transitional measures, the Article 60 text in ESMA's single rulebook and Polskie Radio's report of 11 June 2026. Country totals, legal-basis counts, the monthly timing and the service counts are Komposite's arithmetic from the register files.
-AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
-
----
-
-# Ramp AI Index vs the Census Bureau Survey: Why One Puts U.S. Business AI Use at 56.8 Per Cent and the Other at 25 Per Cent
-
-URL: https://kompositenews.com/ai/ramp-ai-index-vs-census-btos-business-ai-adoption/
-Section: AI
-By: Komposite News Staff
-Published: 2026-11-28T21:30:00Z
-Updated: 2026-11-28T21:30:00Z
-
-Ramp's AI Index says 56.8% of businesses paid for AI in October 2026. The Census BTOS says 25.0%. How each measure works, and what the Super Intelligence rename did.
-
-The Ramp AI Index puts business AI adoption in the United States at 56.8 per cent for October 2026, while the Census Bureau's Business Trends and Outlook Survey puts it at 25.0 per cent for the two weeks to 1 November, and the gap comes mostly from who each one counts and what it counts as use. Ramp measures paid AI transactions among more than 85,000 of its own corporate card customers. The Census survey asks a national sample of U.S. businesses, most of them very small, whether they used the technology. Neither number is wrong, but they answer different questions.
-The two are moving in the same direction. Ramp's index rose 1.0 point in October and 13.3 points from a year earlier. The Census series has risen from 17.3 per cent in the first fortnight measured on its current wording, in November 2025, to 25.0 per cent now.
-How the Ramp AI Index and the Census survey measure adoption
-From Ramp's AI Index page, the Census Bureau's BTOS national file and the Federal Reserve's April 2026 note on adoption measures, which describes the BTOS sample.Ramp AI IndexCensus Bureau BTOS
-Latest figure56.8% (October 2026)25.0% (19 October to 1 November 2026)
-What counts as using AIA paid transaction for an AI product or service in the monthThe business says it used AI, now called SI, in any business function in the past two weeks
-How it is measuredCard, invoice and ACH payments matched by merchant name and line itemA respondent answers a survey question
-Who is coveredMore than 85,000 businesses that use RampA sample of 1.2 million businesses, about 200,000 asked each fortnight
-What it missesFree tools and personal accounts, by Ramp's own accountUse the respondent does not know about. 13.3% answered Do not know
-How oftenMonthlyEvery two weeks
-Ramp counts a business as an adopter in a month when it records a positive transaction for an AI product or service, including subscriptions, tokens and API spending, identified from merchant names and line items. Its page says the method likely underestimates adoption, because free tools and staff using personal accounts leave no payment behind. The Census question, which the Bureau broadened in November 2025 from AI "in producing goods or services" to AI "in any of its business functions", captures free tools but depends on the person filling in the form knowing what the business uses.
-Why the two AI adoption rates are so far apart
-The main reason is the sample. The Federal Reserve's Jeffrey Allen wrote in an April 2026 note that the BTOS distribution generally mirrors the population of firms, and most firms are small. Ramp's sample is businesses that chose its corporate card and spend management platform, which is not a random draw of U.S. firms. Ramp does not say on its page that it reweights its sample to the national business population.
-The gap is widest where AI use is lowest. Ramp's accommodation and food figure is 2.4 times the Census figure, against about 1.6 to 1.7 times in information, finance and professional services. Analysis: that pattern fits a sample effect. A restaurant that runs its spending through Ramp is likely to be larger and more office-like than the typical restaurant in the Census sample, while an information company is digital in either sample.
-Ramp's industry figures and the BTOS sector file. The ratio is Komposite's arithmetic.IndustryRamp, OctoberBTOS, 19 Oct to 1 NovRamp divided by BTOS
-Information80.1%49.6%1.6
-Finance and insurance74.3%42.7%1.7
-Professional, scientific and technical services70.8%40.8%1.7
-Accommodation and food services35.0%14.3%2.4
-All businesses56.8%25.0%2.3
-How AI use by business size differs between Ramp and the Census
-Size works differently in the two. In the Census data, use rises steadily with headcount, from 23.4 per cent at businesses with one to four employees to 44.0 per cent at those with 250 or more. Ramp's figure peaks in its mid-market segment at 66.7 per cent and falls to 59.0 per cent among enterprises. Analysis: one possible reason, which Ramp's page does not test, is that large companies are more likely to buy AI through enterprise software contracts or cloud bills that do not show up as a separate AI merchant.
-BTOS cycle for 19 October to 1 November 2026, from the employment size file, and Ramp's October 2026 segments. Ramp does not publish the employee or revenue cut-offs for its segments, so the rows do not line up one for one.BTOS employment sizeUsing AI (SI)Ramp size segmentPaid AI adoption
-1 to 4 employees23.4%Micro-SMB51.2%
-5 to 925.3%SMB63.2%
-10 to 1927.8%Mid-Market66.7%
-20 to 4928.1%Enterprise59.0%
-50 to 9933.1%
-100 to 24935.3%
-250 or more44.0%
-What changed when the Census Bureau renamed AI as Super Intelligence
-On 29 September 2026 President Trump signed Executive Order 14434, which tells executive agencies to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI" in public communications, websites and reports. It was signed the same day as the White House Accord on Super Intelligence with six AI companies. The Census Bureau applied the order to the survey itself. Beginning with the collection that opened on 19 October, the BTOS question asks whether the business used "Super Intelligence or SI (formerly referred to as Artificial Intelligence or AI)", a change the blogger Simon Willison spotted on the survey's about page. The Bureau's respondent FAQ now defines SI as computer systems that perform tasks normally requiring human intelligence.
-The share answering Yes did not move. The share answering No fell by 3.9 points and the share answering Do not know rose by 4.3 points, from 9.6 per cent to 13.9 per cent, and stayed there in the next fortnight.
-Share of U.S. businesses answering the question on use in any business function, from the Census Bureau's national BTOS file. The SI wording started with the collection that opened on 19 October, which asks about the previous two weeks. Standard errors on the Do not know share are 0.3 points or less.BTOS cycle (reference weeks)WordingYesNoDo not know
-24 Aug to 6 Sep 2026AI23.8%66.5%9.7%
-7 to 20 SepAI23.8%66.4%9.8%
-21 Sep to 4 OctAI24.6%65.8%9.6%
-5 to 18 OctSuper Intelligence (SI)24.2%61.9%13.9%
-19 Oct to 1 NovSuper Intelligence (SI)25.0%61.6%13.3%
-Analysis: a jump of that size in two weeks, against standard errors of a few tenths of a point, is far larger than the survey's normal movement. Komposite cannot prove the cause from published data, but the timing matches the new wording, and the obvious reading is that some respondents who would have said No to "AI" were unsure what "Super Intelligence" meant. The same collection also added a new question on whether employees used generative SI, which 26.8 per cent and then 27.6 per cent of businesses answered Yes.
-The Bureau has not, in anything Komposite found, said whether it will start a new series as it did in December 2025, when it judged that a wording change had produced a level shift. The Yes figure is the one most people quote, and it looks continuous, but anyone using the No or Do not know shares should split the series at 19 October.
-Which AI adoption figure to use
-Use the Census figure for a statement about U.S. businesses as a whole, because its sample is built for that. Use Ramp's figure for spending trends among companies that buy software, and for vendor shares, which the Census does not collect. Ramp reports that 44.8 per cent of its businesses paid Anthropic in October and 40.6 per cent paid OpenAI. Komposite reported in October that Apollo's chief economist drew on Ramp's token data to argue the payoff outside big tech is still missing.
-Mistakes to avoid when quoting either number
-Do not compare Census figures from before December 2025 with later ones, because the wording change created a break. Do not describe Ramp's figure as the share of all U.S. businesses. Ramp's own page calls it the share of businesses on Ramp. Do not compare a Ramp month with a single Census fortnight without saying the periods differ. And do not treat the Census Do not know share after 19 October as a sign of new uncertainty about the technology itself, when the question changed underneath it.
-The next Census release, covering 2 to 15 November, is due on 3 December. Executive Order 14434 also gave the President's science adviser 60 days to send proposed legislative language for a federal definition of Super Intelligence, a deadline that fell on 28 November.
-Checked 28 November 2026 against Ramp's AI Index page (data through October 2026), the Census Bureau's BTOS national, size and sector files (cycle published 19 November), its December 2025 wording note and respondent FAQ, Executive Order 14434 and the Federal Reserve's April 2026 note. The ratios and the changes between cycles are Komposite's arithmetic.
 AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
