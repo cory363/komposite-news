@@ -285,6 +285,50 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# The Final Bank Capital Rule Raises Requirements 0.4 Percent at the Largest Holding Companies and Cuts Them 6.7 to 9.2 Percent for Banks on the Standardised Approach, Before an Unrealised-Loss Offset
+
+URL: https://kompositenews.com/markets/bank-capital-final-rule-largest-holding-companies-up-0-4-per-cent/
+Section: Markets
+By: Komposite News Staff
+Published: 2026-12-14T17:00:00Z
+Updated: 2026-12-14T17:00:00Z
+
+The OCC, Federal Reserve and FDIC finalised their bank capital rule on 10 December. Their estimates show +0.4 percent at the largest holding companies and cuts of 6.7 to 9.2 percent at standardised-approach banks. It takes effect on 1 January 2028.
+
+The OCC, the Federal Reserve and the FDIC finalised their bank capital rule on 10 December, effective 1 January 2028. The agencies' release says that "as a result of these rules" capital requirements "will modestly decrease for large banks and moderately decrease for smaller banks". The rule's own estimates say the largest holding companies' common equity requirement rises 0.4 percent from this rule alone, and the cuts that reach them arrive only through other rules.
+The final rule notice runs to 1,728 pages and merges the two proposals the agencies published on 27 March, one on the standardised approach for most banks and one on a new expanded risk-based approach for the largest. The agencies' press release says the final rules are generally similar to the March proposals. Category I and II, in the agencies' tiering, are the largest and most internationally active banks. Category III and IV are holding companies above $100 billion in assets.
+What do the agencies' own estimates say, by size?
+The notice estimates the effect on requirements for each group against the rules now in force. The signs differ by group, and they are not the ones the release's two adjectives suggest.
+Source: Tables XIII.1 and XIII.9 of the agencies' final rule notice. The agencies' estimates for this rule alone against current requirements, using balance sheets from mid-2025 and an average of the 2024, 2025 and 2026 stress capital buffers. Category I and II figures include the GSIB surcharge and stress buffer. Komposite regrouped the rows.Banking organisationsRisk-weighted assetsCommon equity tier 1 requirementTier 1 requirementCET1 after the unrealised-loss offset
+Category I and II holding companies+1.0% (Category I and II combined)+0.4%+0.6%Not shown
+Category I and II bank subsidiariesNot given separately-5.4%-2.4%Not shown
+Category III and IV holding companies-9.5%-6.7%-6.8%-3.5%
+Category III and IV bank subsidiaries-9.2%-9.2%-7.9%-4.7%
+Holding companies, $10 to $100 billion-8.0%-8.0%-8.0%Not required
+Bank subsidiaries, $10 to $100 billion-8.2%-8.2%-7.5%Not required
+Holding companies, under $10 billion-7.5%-7.5%-7.4%Not required
+Bank subsidiaries, under $10 billion-7.7%-7.7%-6.6%Not required
+For the biggest holding companies the figure is positive. The agencies estimate that this rule alone raises the aggregate common equity tier 1 requirement of Category I and II holding companies by about 0.4 percent and their tier 1 requirement by about 0.6 percent, while the same rule lowers the requirement at their bank subsidiaries by 5.4 percent. The notice gives the reason as market risk and operational risk, which are concentrated at the holding company. Across Category I and II firms, market risk-weighted assets are estimated to rise about 10 percent, half the 20 percent rise under the March proposal.
+Every other group sees a cut. Standardised-approach banks overall see risk-weighted assets fall 8.6 percent at bank subsidiaries and 8.9 percent at holding companies. By size, the fall in the common equity requirement runs from 6.7 percent at Category III and IV holding companies to 9.2 percent at their bank subsidiaries, with the middle and smaller tiers between 7.5 and 8.2 percent.
+Where does the largest banks' decrease come from?
+From other rules, by the notice's own table. It starts with the recent changes to the enhanced supplemental leverage ratio, adds this rule, and then adds the Federal Reserve's separate rule on the GSIB surcharge, which the agencies' release describes as measuring systemic risk, and the stress test reforms.
+Source: Table XIII.5 of the final rule notice. Cumulative change in aggregate requirements. In the March proposals the agencies had estimated +1.4% for this rule and -4.8% cumulatively on common equity tier 1.Step, Category I and II holding companiesCommon equity tier 1Tier 1
+Recent changes to the enhanced supplemental leverage ratioNo change shown-2.7%
+Plus this capital rule+0.4%-2.1%
+Plus the Federal Reserve's GSIB surcharge rule-3.5%-5.3%
+Plus the stress test reform package-4.1%-5.9%
+On common equity, the requirement moves from +0.4 percent with this rule to -3.5 percent once the surcharge rule is counted and -4.1 percent with the stress test changes. That is Komposite's reading of the table, and the notice supports it. It says the combined effect of this rule and the surcharge rule on the largest banks' common equity requirements is "an estimated decrease of 3.5 percent". The release describes the package of rules. For the capital rule taken alone, the notice's estimate for the biggest holding companies is an increase.
+What changes for banks below the largest tier?
+The notice describes three risk-weight changes for the standardised approach. The risk weight on corporate exposures falls from 100 percent to 95 percent. The weight on assets with no specific category, which includes most consumer lending, falls from 100 percent to 90 percent. And residential mortgages get a broader range of weights, based on loan-to-value ratio and private mortgage insurance, with an option to keep the simpler existing weights.
+The rule also removes the threshold deduction for mortgage servicing assets for every bank, including those on the community bank leverage ratio. A bank can weight them at 250 percent, the figure now applied to those under the threshold, or use a loan-to-value approach. The agencies say the deduction was "a strong disincentive" for mortgage origination and servicing.
+What offsets the cut, and when
+Category III and IV banks, and any bank that opts into the expanded approach, must count most unrealised gains and losses on securities in regulatory capital. The agencies estimate that this partly offsets the cut, taking the common equity requirement decrease at Category III and IV bank subsidiaries from 9.2 percent to 4.7 percent. An optional five-year transition runs from 1 January 2028. The market risk and credit valuation adjustment frameworks have an optional six-month delay. Category I and II banks move to a single set of ratios on the expanded approach, and the notice removes the internal-model advanced approaches.
+The estimates come with limits the agencies state. They use balance sheets as of the second quarter of 2025, assume banks do not change their activities in response and average the stress capital buffers of three stress test cycles. The date to watch is 1 January 2028, when the rule takes effect and the transition periods begin. Komposite covered the OCC's separate guidance on bank investments in venture funds on 10 December.
+Checked 14 December 2026 against the agencies' joint final rule notice of 10 December 2026 (OCC Docket OCC-2026-0265, Federal Reserve Docket R-1888, FDIC RIN 3064-AF29 and 3064-AG23), including its summary, overview, timeframe and economic analysis tables, the agencies' joint press release of 10 December, and the Federal Register records of the 27 March 2026 proposals (91 FR 15332 and 91 FR 14952). The regrouped table, the comparison of the release's wording with the tables and the "alone" reading are Komposite's. The Federal Reserve's separate surcharge rule was not read for this story. As of 13 December the notice had not appeared in the Federal Register, and the agencies' release still gives 1 January 2028 as the effective date.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # Affirm Bank Gets FDIC Deposit Insurance 321 Days After It Applied, With a $350 Million Capital Floor and 15 Conditions to OneMain's 20
 
 URL: https://kompositenews.com/fintech/affirm-bank-fdic-approval-321-days-conditions-onemain/
@@ -698,80 +742,4 @@ Mistakes to avoid when quoting either number
 Do not compare Census figures from before December 2025 with later ones, because the wording change created a break. Do not describe Ramp's figure as the share of all U.S. businesses. Ramp's own page calls it the share of businesses on Ramp. Do not compare a Ramp month with a single Census fortnight without saying the periods differ. And do not treat the Census Do not know share after 19 October as a sign of new uncertainty about the technology itself, when the question changed underneath it.
 The next Census release, covering 2 to 15 November, is due on 3 December. Executive Order 14434 also gave the President's science adviser 60 days to send proposed legislative language for a federal definition of Super Intelligence, a deadline that fell on 28 November.
 Checked 28 November 2026 against Ramp's AI Index page (data through October 2026), the Census Bureau's BTOS national, size and sector files (cycle published 19 November), its December 2025 wording note and respondent FAQ, Executive Order 14434 and the Federal Reserve's April 2026 note. The ratios and the changes between cycles are Komposite's arithmetic.
-AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
-
----
-
-# Every Nvidia Nemotron 3 and 3.5 Model Since December 2025: Parameters, Context Length, Licence and the Benchmarks Nvidia Published
-
-URL: https://kompositenews.com/ai/nvidia-nemotron-3-and-3-5-models-parameters-licences-benchmarks/
-Section: AI
-By: Komposite News Staff
-Published: 2026-11-28T21:00:00Z
-Updated: 2026-11-28T21:00:00Z
-
-Nvidia's Nemotron 3 and 3.5 releases from Dec 2025 to Nov 2026: parameters, context, licence and benchmarks. Every release since Ultra in June uses OpenMDW 1.1.
-
-Nvidia has released 13 main Nemotron 3 and 3.5 models since 15 December 2025, from a 1.55 billion-parameter reranker to the 550 billion-parameter Nemotron 3 Ultra, and every one since Ultra in June has shipped under the OpenMDW 1.1 licence instead of Nvidia's own Nemotron licence. The model cards also show that Nvidia's published scores for a given model change from card to card, so a reader comparing Nemotron releases should take each number from the same table.
-The record below is Komposite's, from the Hugging Face card of each release, read on 28 November. Nvidia's Hugging Face account holds 235 repositories with Nemotron in the name. Most are quantised copies or research checkpoints, which are left out here.
-Every Nemotron 3 and 3.5 release, with size and licence
-Each row from the model's Hugging Face card, read on 28 November 2026. Release dates are the dates the cards give. Parameter counts and context lengths are Nvidia's. Quantised copies (FP8, NVFP4, GGUF) and research checkpoints under the Nemotron Labs name are left out.ModelReleasedParameters (total / active)ContextLicenceWhat it does
-Nemotron 3 Nano 30B-A3B15 Dec 202530B / 3.5BUp to 1M tokensNemotron Open Model LicenseText, reasoning
-Nemotron 3 Super 120B-A12B11 Mar 2026120B / 12BUp to 1MNemotron Open Model LicenseText, reasoning
-Nemotron 3 Nano 4B16 Mar 20263.97BUp to 262KNemotron Open Model LicenseSmall text model for edge devices
-Nemotron 3 Nano Omni 30B-A3B28 Apr 202631B / about 3BUp to 256KNVIDIA Open Model AgreementVideo, audio, image and text in, text out
-Nemotron 3 Ultra 550B-A55B4 Jun 2026550B / 55BUp to 1MOpenMDW 1.1Text, reasoning
-Nemotron 3.5 Lightning 30B-A3B11 Aug 202630B / 3BUp to 1MOpenMDW 1.1Text, reasoning
-Nemotron 3.5 Super VL 120B-A12B15 Oct 2026120B / 12BUp to 1MOpenMDW 1.1Vision and language
-Nemotron 3.5 Bolt 74B-A9B15 Oct 202674B / 9BUp to 256KOpenMDW 1.1Compressed from Super VL, for local agents
-Embed 8B and Rerank 8B20 Oct 20268BOpenMDW 1.1Search retrieval, built on Mistral's Ministral 3
-Nemotron 3.5 Bolt E4B23 Oct 20268B / 4B effective64KOpenMDW 1.1, plus Apache 2.0 for Gemma 4Post-trained from Google's Gemma 4 E4B
-Nemotron 3.5 Transcribe 30B-A4B28 Oct 202634B / 4.3B65,536 tokens, up to 1 hour of audioOpenMDW 1.1Speech recognition
-Nemotron 3.5 Rerank 1BPublic since 13 Nov, card says 30 Nov1.55BOpenMDW 1.1Search reranking, built on Ministral 3 3B
-Most of the large models are mixtures of experts, which route each token through a small share of the network. Nemotron 3 Ultra holds 550 billion parameters and uses 55 billion per token. Super holds 120 billion and uses 12 billion. The family mixes Mamba-2 layers, a design that handles long inputs cheaply, with standard attention layers. Nvidia lists a context of up to one million tokens for Nano, Super, Ultra, Lightning and Super VL.
-Two releases are not Nvidia's own base models. Bolt E4B is post-trained from Google's Gemma 4 E4B, and its card says Gemma 4 itself remains under Apache 2.0. Embed 8B and Rerank 1B start from Mistral's Ministral 3 models. Bolt 74B, according to its card, was compressed from Super VL and has a 2-bit version that fits in 24GB of memory.
-Why Nvidia switched Nemotron to the OpenMDW licence
-Nvidia has not explained the switch on any of the cards. What the cards show is the timing. Nano 30B, Super and Nano 4B use the NVIDIA Nemotron Open Model License. Nano Omni in April used a third text, the NVIDIA Open Model Agreement. From Ultra on 4 June, every release in the table uses OpenMDW 1.1, a licence written for models rather than code.
-From the Nemotron Open Model License (version dated 15 December 2025) and the OpenMDW 1.1 text. Komposite's summary, not legal advice.TermNVIDIA Nemotron Open Model LicenseOpenMDW 1.1
-Used forNano 30B, Super, Nano 4BEvery release since Ultra in June 2026
-Commercial useYes, the licence says the works are commercially usableYes, the grant is to deal in the materials without restriction
-What it coversThe model and derivative worksWeights and architecture, plus data, documentation and software released with them
-AttributionA Notice file stating the model is licensed by NVIDIA under its Nemotron licenceKeep the licence and existing copyright and origin notices
-Ends if you sueYes, over patent or copyright claims about the modelYes, over patent or copyright claims, unless you are countersuing
-Other termsDelaware law, Santa Clara courts, export and sanctions complianceNo field-of-use limits, no rules on outputs
-Analysis: for a company building on these models, the practical change is small but real. Both licences allow commercial use and derivatives, and neither restricts outputs. OpenMDW drops Nvidia's required notice wording and its Delaware choice of law, and it explicitly covers the data and documentation released with the weights. That makes an OpenMDW Nemotron easier to fold into a product that already ships Apache or MIT software.
-What benchmarks Nvidia published for each Nemotron model
-Each card carries its own benchmark table, and the tables are not consistent. The early cards report SWE-bench through the OpenHands agent and a hard subset of Terminal-Bench. From Ultra on, the cards switch to SWE-bench Verified and Terminal-Bench 2.1. Komposite took the four benchmarks that appear most often.
-Each model's score as reported on its own Hugging Face card, with the benchmark version in brackets where the card names one. Humanity's Last Exam is without tools. The versions differ, so read down a column with care.ModelGPQAHumanity's Last ExamSWE-benchTerminal-Bench
-Nemotron 3 Nano 30B73.010.638.8 (OpenHands)8.5 (hard subset)
-Nemotron 3 Super 120B79.2318.2660.47 (OpenHands)25.78 (hard subset)
-Nemotron 3 Ultra 550B87.026.770.7 (Verified)56.4 (2.1)
-Nemotron 3.5 Lightning 30B75.44 (Diamond)11.72 (text only)51.56 (Verified)24.58 (2.1)
-Nemotron 3.5 Super VL 120B89.52 (Diamond)31.79 (text only)71.10 (Verified)60.67 (2.1)
-Nemotron 3.5 Bolt 74B88.83 (Diamond)28.73Not reported53.93 (2.1)
-On Nvidia's own numbers, the October Super VL release scores above the much larger Ultra on GPQA, Humanity's Last Exam and Terminal-Bench 2.1, with under a quarter of Ultra's active parameters per token. The same card shows Ultra ahead on SWE-bench Verified.
-The same model scores differently on different Nvidia cards
-When a later card lists an earlier Nemotron as a comparison, the score often differs from the one on the earlier model's own card. Some gaps come from a changed benchmark version, such as Super's SWE-bench result moving from the OpenHands harness to Verified. Others appear with the benchmark name unchanged. Lightning scores 24.58 on Terminal-Bench 2.1 on its own card and 23.46 on the Bolt 74B card two months later.
-Scores for the same model in two of Nvidia's own model cards, from the Nano, Super, Ultra, Lightning, Super VL and Bolt 74B cards. Komposite's comparison.ModelBenchmarkOn its own cardOn a later Nvidia cardLater card
-Nemotron 3 NanoGPQA73.074.05 (Diamond)Lightning
-Nemotron 3 NanoHumanity's Last Exam, no tools10.610.89Lightning
-Nemotron 3 SuperHumanity's Last Exam, no tools18.2620.30Lightning
-Nemotron 3 SuperSWE-bench60.47 (OpenHands)63.08 (Verified)Lightning
-Nemotron 3 UltraHumanity's Last Exam26.729.2 (text only)Super VL
-Nemotron 3 UltraSWE-bench Verified70.773.9Super VL
-Nemotron 3 UltraTerminal-Bench 2.156.454.8Super VL
-Nemotron 3.5 LightningHumanity's Last Exam, no tools11.7210.47Bolt 74B
-Nemotron 3.5 LightningTerminal-Bench 2.124.5823.46Bolt 74B
-None of the gaps is large, and re-running a benchmark gives slightly different results. But some of them are bigger than the margins Nvidia uses to rank models in the same tables, which is why a comparison should take all its numbers from one card.
-Where Nvidia's own tables show rivals ahead
-The cards are candid about competitors. On the Lightning card, Nvidia's model has the top score on none of the 14 benchmark rows. Alibaba's Qwen 3.6 35B leads most of them, and Google's Gemma 4 26B leads on SciCode, IFBench and one agent test. On the Super VL card, Qwen3.8-Flash-Next scores 85.80 on Terminal-Bench 2.1 against Super VL's 60.67. Nvidia's case for these models rests on running speed, memory use and the licence rather than on topping every table. Licence terms are where open models now compete: Mistral released Large 4 under a modified MIT licence that requires a deal for hosted services, a condition neither Nemotron licence imposes. Komposite covered the Super VL and Bolt launch in October.
-How to check a Nemotron model's terms before using it
-Open the model's Hugging Face page and read the license field at the top of the card, not the family name. Two releases in the same month can carry different licences.
-Read the governing terms line in the card. Bolt E4B adds Gemma 4's Apache 2.0 terms to OpenMDW.
-Check the release date section, which can differ from the date the repository was created.
-Take benchmark scores from a single table, and note the benchmark version beside each number.
-Mistakes to avoid when comparing Nemotron releases
-Do not read "30B-A3B" as a 30 billion-parameter dense model. The first number is total parameters and the second is active per token. Do not assume a quantised copy, such as an NVFP4 or 2-bit GGUF file, scores like the full-precision model. Bolt 74B's card shows its 24GB version below the BF16 version on most rows. And do not date a model by its repository. The Nano 30B repository was created on 4 December 2025, eleven days before the release date its card gives.
-The newest entry, Rerank 1B, has been downloadable since 13 November, and its card gives a release date of 30 November, the next date on Nvidia's own Nemotron calendar.
-Checked 28 November 2026 against the Hugging Face model cards linked in the first table, the NVIDIA Nemotron Open Model License (version of 15 December 2025) and the OpenMDW 1.1 licence. The licence count by release and the cross-card score comparison are Komposite's.
 AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
