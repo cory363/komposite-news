@@ -192,7 +192,7 @@ const zone = `<main id="main" class="wrap abczone">
   <article class="lhero">
     <div class="lhero-frame">
     <a class="lhero-img" href="${lead.url}"><img src="${esc(lead.img)}" alt="${esc(lead.alt)}" loading="lazy"></a>
-    <div class="lhero-tx">
+    <div class="lhero-tx${lead.title.length > 140 ? " t-xlong" : lead.title.length > 90 ? " t-long" : ""}">
       <div class="abckick">${esc(lead.kick)}</div>
       <h2><a href="${lead.url}">${esc(lead.title)}</a></h2>
       <p class="lhero-dek">${esc(lead.dek)}</p>
