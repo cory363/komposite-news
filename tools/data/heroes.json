@@ -3742,5 +3742,14 @@
   "alt": "The columned facade of the New York Stock Exchange building with American flags in front",
   "creditHtml": "<a href=\"https://unsplash.com/@davidvives?utm_source=komposite_news&amp;utm_medium=referral\" rel=\"noopener\">David Vives</a> via <a href=\"https://unsplash.com/?utm_source=komposite_news&amp;utm_medium=referral\" rel=\"noopener\">Unsplash</a>",
   "creditLine": "Photograph via Unsplash"
+ },
+ "technology/seiko-srpl83-vs-orient-kamasu-blue-spec-check": {
+  "id": "supplied:SRPL83_RA-AA0002L_1",
+  "url": "/assets/img/stories/seiko-srpl83-orient-kamasu-blue.jpg",
+  "width": 1600,
+  "height": 900,
+  "alt": "Two blue-dial steel automatic watches side by side on a black background, a Seiko 5 Sports at left and an Orient Kamasu at right",
+  "creditHtml": "Supplied",
+  "creditLine": "Photograph supplied"
  }
 }
