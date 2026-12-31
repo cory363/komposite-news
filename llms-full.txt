@@ -285,6 +285,52 @@ RelatedBanks test blockchain settlement without abandoning existing rails ›The
 
 ---
 
+# Seiko 5 Sports SRPL83 vs. Orient Kamasu: What an Extra $75 Buys, Part by Part
+
+URL: https://kompositenews.com/technology/seiko-srpl83-vs-orient-kamasu-blue-spec-check/
+Section: Technology
+By: Komposite News Staff
+Published: 2026-12-31T17:00:00Z
+Updated: 2026-12-31T17:00:00Z
+
+The $450 Seiko 5 Sports SRPL83 and $375 Orient Kamasu compared by component: movement, accuracy, crystal, bezel, case, water resistance and price.
+
+The Orient Kamasu is the better-equipped watch for less money. At $375 it has a sapphire crystal, a screw-down crown and a 200-meter rating. The $450 Seiko 5 Sports SRPL83 has none of those three, and puts its extra $75 into a glass bezel, a reworked bracelet and a window onto the movement.
+On a table the two are easy to confuse. Both are blue, both are steel, and both wind themselves from the motion of the wrist and show the day and date. The differences are in the parts list, which is where two companies working to a similar budget reveal what they think a buyer will notice. This comparison uses published specifications. Komposite has not tested either watch.
+The parts list
+Sources: Seiko's US product page, read 31 December 2026, and Orient Watch USA, price last read 3 December 2026. Prices can change.ComponentSeiko 5 Sports SRPL83Orient Kamasu RA-AA0002L39B
+Movement4R36 automatic, 24 jewelsF6922 automatic, 22 jewels
+Power reserveAbout 41 hoursAbout 40 hours
+Rated accuracy+45 to -35 seconds a day+25 to -15 seconds a day
+CrystalCurved Hardlex (hardened mineral glass)Sapphire
+BezelUnidirectional, glossy glass insertUnidirectional, 120 clicks, aluminum insert
+CrownAt four o'clock, push-pullScrew-down
+Case backSee-through, screwedNo display back listed
+Water resistance10 bar (about 100 meters)200 meters
+Diameter and thickness42.5mm by 13.9mm41.8mm by 12.8mm
+Lug to lug46mmAbout 47mm
+Strap width22mm22mm
+US price$450$375
+Movement: the tolerance matters more than the reserve
+The engines are close relatives in function. Seiko's 4R36 and Orient's F6922 can each be wound by hand, and each stops its seconds hand when the crown is pulled so the time can be set exactly. An hour separates their power reserves, which is too little to plan around.
+Accuracy is where the paper gap opens. Seiko allows the 4R36 to gain up to 45 seconds or lose up to 35 in a day, a window 80 seconds wide. Orient's window is 40 seconds, half that. Left uncorrected at the outer limit, the Seiko could be 5 minutes 15 seconds fast after a week and the Orient 2 minutes 55 seconds, by Komposite's arithmetic. Those are limits, not forecasts, and a given example of either watch may run far closer to true. They do show how much variation each maker is prepared to accept.
+Seiko's answer is visibility. The SRPL83 has a see-through back, so the owner can watch the rotor swing. It also publishes a magnetic resistance figure of 4,800 A/m.
+Crystal and bezel: two different uses of glass
+This is the clearest split. Orient covers the dial in sapphire, which resists the fine scratches left by desks, keys and door frames much better than mineral glass does. Seiko uses curved Hardlex, its own hardened mineral glass, and then adds more glass around it, in a glossy bezel insert that catches light where the Orient's aluminum ring stays flat.
+The Seiko therefore puts its premium material where it is seen, and the Orient puts its premium material where it takes the wear. Sapphire can still chip or crack under a hard knock, so neither watch is immune to an accident.
+Case: slimmer is not the same as smaller
+The Kamasu is 0.7mm narrower and 1.1mm thinner than the SRPL83. It is also about a millimeter longer from the tip of one lug to the other, the measurement that decides whether a watch overhangs a small wrist. A buyer who wants something to slide under a cuff should look at the Orient first. A buyer with a narrow wrist should try both.
+Seiko lists the SRPL83 at 187 grams and says the bracelet is a new design with rounded links. Both watches take a standard 22mm strap, so rubber or nylon is an easy change.
+Water: a rating and the crown behind it
+Orient rates the Kamasu to 200 meters and gives it a crown that screws down against the case. Seiko rates the SRPL83 to 10 bar, about 100 meters. Either number covers a swim, and neither maker presents its watch here as an ISO-certified diver's watch. The Orient simply leaves more margin, provided the seals are kept in good order and the crown is closed.
+Price, and who should pay it
+The SRPL83 costs 20 percent more than the Kamasu. What the money returns is mostly visual: the sunray dial with applied markers, the gloss of the bezel, the rounded bracelet, the display back and a shape descended from Seiko's SKX. Those are fair reasons to buy a watch, since most people look at one far more often than they swim in it.
+Anyone choosing on equipment should take the Kamasu. It is cheaper, thinner, harder to scratch and rated to twice the depth, and its maker holds the movement to a tighter tolerance. The Seiko is the one to buy for how it looks, and its buyer should know that is what the $75 is for.
+Checked 31 December 2026 against Seiko's US product page for the SRPL83. Orient's figures come from Orient Watch USA's product listing and Orient's published movement rating, and its price was last confirmed on 3 December 2026. The weekly drift and price percentages are Komposite's arithmetic.
+AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
+
+---
+
 # The SEC's Short-Selling Rewrite Would End Form SHO, Publish Only Totals on Securities Loans and Start Loan Reporting in 2029 at the Earliest, for an Estimated $1.2 Billion Saved
 
 URL: https://kompositenews.com/markets/sec-short-selling-rewrite-form-sho-securities-loans-2029/
@@ -626,115 +672,3 @@ Where experience may count
 The payment data shows who is paying for AI. It says nothing about why.
 Where experience helps most is in deciding where AI belongs. An owner with 30 years in a trade already knows which jobs are routine and where a small mistake turns expensive, and the sort depends on that knowledge.
 Paying for a tool is different from knowing where it fits. Younger owners may be starting faster, and older owners often know their businesses better. The owners who gain the most may be the ones who bring both. They are willing to adopt new tools, and they have the judgment to know which decisions should remain human.
-
----
-
-# MiCA Crypto-Asset Service Providers by EU Country: 415 Firms on ESMA's Register, Five Months After the Transition Ended
-
-URL: https://kompositenews.com/crypto/mica-casp-register-by-country-november-2026/
-Section: Crypto
-By: Komposite News Staff
-Published: 2026-11-28T22:00:00Z
-Updated: 2026-11-28T22:00:00Z
-
-ESMA's MiCA register lists 415 crypto-asset service providers in 28 countries as of 24 Nov 2026. Germany 135, mostly bank notices. France leads new licences. None in Poland.
-
-The European Securities and Markets Authority's register of firms allowed to offer crypto services under MiCA, the EU's Markets in Crypto-Assets Regulation, now holds 415 entries from 28 countries, and its most recent update is dated 24 November 2026. Germany accounts for 135 of them, but 127 of those are banks and brokers that used MiCA's notification route rather than applying for a crypto licence. Counting only full licences, France leads with 30, followed by the Netherlands with 23 and Malta and Cyprus with 20 each. No firm lists Poland or Romania as its home country.
-The count is Komposite's, from every row of ESMA's register file. The register matters more now than it did a year ago. Every national transition period under Article 143 of MiCA has ended, the last on 1 July 2026, so a firm offering crypto services to EU clients should now appear on it. ESMA publishes the file weekly, and it can lag decisions already taken by national regulators.
-How many crypto firms hold a MiCA licence in each EU country
-MiCA offers two routes. A firm with no other EU financial licence must apply for authorisation under Article 63. A bank, investment firm, e-money institution or other already regulated firm can instead notify its regulator. Article 60 lets a credit institution provide crypto services if it notifies its home regulator at least 40 working days before it starts. ESMA added a column in October that records which route each entry used, according to its description of the register fields.
-Komposite's count of every row in ESMA's interim register of crypto-asset service providers, whose most recent entry update is dated 24 November 2026. "Basis not stated" means the national regulator left ESMA's new legal-basis field blank. The transition column is each country's grandfathering period from 30 December 2024, from ESMA's list. Every period has now ended. ESMA noted that some periods were regulators' expectations when it compiled the list.Home countryEntriesArticle 63 licenceArticle 60 noticeBothBasis not statedTransition allowed
-Germany135812712 months
-France36276318 months
-Netherlands302376 months
-Cyprus26156518 months
-Malta2420418 months
-Spain1811718 months
-Austria131312 months
-Luxembourg131318 months
-Czechia1211118 months
-Ireland121212 months
-Latvia12126 months
-Liechtenstein126618 months
-Italy101018 months
-Denmark7718 months
-Lithuania74312 months
-Slovakia76112 months
-Croatia6618 months
-Norway6612 months
-Bulgaria54118 months
-Finland556 months
-Slovenia5326 months
-Greece43118 months
-Estonia3318 months
-Belgium2218 months
-Portugal21118 months
-Hungary116 months
-Iceland1118 months
-Sweden119 months
-Poland06 months
-Romania018 months
-Total415156173878
-Twelve regulators had not filled in the new column by 24 November. They include Luxembourg's, whose 13 entries include Coinbase, and Ireland's, whose 12 include two Kraken companies. The 156 entries marked as Article 63 licences are therefore a floor, not a total.
-Why Germany's count is mostly banks
-Of Germany's 135 entries, 127 are Article 60 notices. At least 81 belong to cooperative or savings banks, going by names such as Volksbank, Raiffeisenbank, VR-Bank and Sparkasse. They sit beside larger notifiers including Commerzbank, DekaBank, DZ Bank, N26, Trade Republic and, since 12 October, Deutsche Bank. Only eight German entries are Article 63 licences, among them Boerse Stuttgart Digital Custody, BitGo Europe and Bitpanda's asset management arm.
-Analysis: Germany's lead says more about its banking structure than about crypto. Germany has hundreds of small cooperative and savings banks, and each one that wants to offer crypto trading to its own customers files its own notice. Two of them, Raiffeisenbank Landshuter Land and VR-Bank Passau, carry dates of 3 and 7 December, so the German total will keep rising without a single new crypto company.
-Where the big exchanges got their licences
-The largest exchanges spread across five regulators. Malta licensed OKX, Crypto.com's European entity and Gemini. Austria licensed Bitpanda, Bybit and KuCoin. Coinbase chose Luxembourg, Kraken Ireland and Robinhood Lithuania. Circle's French e-money company used the Article 60 route in April 2026.
-Selected entries from ESMA's register file, in date order. Binance, Bitget and MEXC have no entry under those names.Firm on the registerHome regulator's countryDateBasis
-MoonPay EuropeNetherlands30 Dec 2024Article 63
-OKX EuropeMalta27 Jan 2025Article 63
-Foris DAX MT (Crypto.com)Malta27 Jan 2025Article 63
-BitpandaAustria9 Apr 2025Article 63
-Bybit EUAustria28 May 2025Article 63
-Robinhood EuropeLithuania29 May 2025Article 63
-Coinbase LuxembourgLuxembourg20 Jun 2025Not stated
-Payward Europe Solutions (Kraken)Ireland25 Jun 2025Not stated
-BitvavoNetherlands26 Jun 2025Article 63
-Gemini Intergalactic EUMalta21 Aug 2025Article 63
-Revolut Digital Assets (Europe)Cyprus20 Oct 2025Article 63
-KuCoin EU ExchangeAustria27 Nov 2025Article 63
-Circle Internet Financial EuropeFrance23 Apr 2026Article 60
-Ripple Payments EuropeLuxembourg29 Jun 2026Not stated
-Deutsche BankGermany12 Oct 2026Article 60
-Binance has no entry under its own name, and neither do Bitget or MEXC. MEXC Global does appear on ESMA's separate list of non-compliant entities, entered by the Dutch regulator, the AFM, which says it served Dutch clients without a MiCA licence.
-Most licensed firms passport widely. Of the 415 entries, 163 list 29 or more countries where they intend to serve clients, which is all or nearly all of the European Economic Area. Another 173 list a single country, and 115 of those are German entries serving their home market.
-When the licences were granted
-The register filled slowly and then all at once. June 2026, the last month before the final transition ended, produced 76 entries, more than any other month and more than the whole first half of 2025.
-Komposite's count by the authorisation or notification date ESMA gives for each entry in the register file. Two German entries carry December dates.Date on the register entryEntriesWhat was happening
-30 Dec 2024 to 30 Jun 202543First licences, while every country's transition was still running
-Jul to Dec 2025109Transitions ended in the six, nine and 12-month countries
-Jan to May 202667Only the 18-month countries were still in transition
-Jun 202676The last month before the 1 July 2026 cut-off
-Jul to Nov 2026117After every transition had ended
-Dated Dec 20262Two German cooperative banks with future start dates
-No date1
-Transition periods were short in some countries. ESMA's list shows six months in the Netherlands, Finland, Hungary, Latvia, Poland and Slovenia, nine in Sweden and 12 in Germany, Ireland, Austria, Lithuania, Slovakia and Norway. The other 17 countries took the full 18 months to 1 July 2026. ESMA warned in December 2024 that a firm licensed late in one country could face a gap of up to six months in another country whose transition had already closed.
-What the services on the register cover
-Custody and order execution are the most common permissions. By Komposite's keyword count, 242 entries list execution of orders for clients, 240 custody, 223 transfer services and 194 exchange of crypto-assets for money. Only 22 hold permission to operate a trading platform, the MiCA term for an exchange order book. They include OKX Europe, Bitvavo, Bitstamp Europe, a Kraken company in Ireland and Revolut's Cyprus unit. Coinbase Luxembourg's entry lists seven services, from custody to transfers, but not platform operation.
-Withdrawals are rare. Two entries carry a withdrawal date: Decubate in the Netherlands, which asked for its authorisation to be revoked in March 2026, and Stratos Europe in Cyprus, whose authorisation ended in April 2026. A third, Payhound in Malta, has its own name in the withdrawal-date field, an apparent data-entry error.
-Why Poland has no firms on the register
-Poland cut its transition to six months, but it has no MiCA authority able to grant a licence. Its president vetoed the crypto-assets bill that would have made the financial regulator, the KNF, the supervisor for a third time on 11 June 2026, Polskie Radio reported. The KNF had warned that Polish firms could lose the ability to obtain licences after 1 July. Polish clients can still be served by a firm licensed elsewhere in the EU and passported into Poland. Komposite found no Polish home-state entry in the 24 November file. Romania, which allowed the full 18 months, has none either.
-Firms national regulators say are operating without a licence
-ESMA also publishes a list of non-compliant entities, and it has grown since the transition ended. It holds 218 entries, 52 of them with decisions dated on or after 1 July 2026. Italy's CONSOB has filed 181 of the 218, mostly trading websites listed by name and web address. All 27 Lithuanian entries are companies, each listed with the crypto services the Bank of Lithuania says it provided, and every one carries a decision date after 1 July.
-Komposite's count of ESMA's list of non-compliant entities, updated to 23 November 2026. It holds firms that national regulators say offered crypto services without MiCA authorisation.Regulator that listed the firmsEntriesWith a decision dated 1 July 2026 or later
-CONSOB, Italy18123
-Bank of Lithuania2727
-FSMA, Belgium60
-Czech National Bank11
-Estonian Financial Supervision Authority11
-AFM, Netherlands10
-National Bank of Slovakia10
-Total21852
-Komposite reported in October that ESMA told national regulators licensed firms should stop offering non-compliant stablecoins, and that USDC became the EU's first significant e-money token. Both rules apply only to firms on the main register. Outside the EU, Britain is running its own process: Komposite reported that the FCA opened a five-month window for crypto applications on 30 September.
-How to check whether a crypto firm is licensed under MiCA
-Open ESMA's MiCA page and download the crypto-asset service provider file, CASPS.csv, from the interim register section.
-Search the legal entity name, not the brand. Kraken appears as Payward and Crypto.com as Foris DAX.
-Check the column of countries where the firm intends to provide services. A licence in Malta covers your country only if your country is in that list.
-Check the services column. A firm licensed for custody and transfers is not thereby licensed to run an exchange.
-Search the same name in NCASP.csv, the non-compliant list, and on your national regulator's warning page.
-Mistakes to avoid when reading ESMA's MiCA register
-The first is treating the country count as a measure of crypto activity. Germany's total is mostly bank notices, and Malta's 24 entries include several of the largest exchanges. The second is reading the Article 63 column as complete, because twelve regulators have not filled it in. The third is assuming the file is final. ESMA calls it an interim register and said on its MiCA page that the CSV files would be integrated into its IT systems in mid-2026. In late November they are still CSV files, updated weekly, and they carry entry dates as late as 7 December. The fourth is reading a missing name as a ban. A firm can serve EU clients through a group company with a different legal name, so check the LEI and the group before concluding that a brand has no licence.
-The next entries already in the file take effect on 3 and 7 December, both German cooperative banks. The bigger change to watch is a Polish law that would let the KNF license firms at home, which three vetoes have so far blocked.
-Checked 28 November 2026 against ESMA's CASPS.csv (updated to 24 November) and NCASP.csv (updated to 23 November), ESMA's register field descriptions, its list of grandfathering periods under Article 143(3), its December 2024 statement on transitional measures, the Article 60 text in ESMA's single rulebook and Polskie Radio's report of 11 June 2026. Country totals, legal-basis counts, the monthly timing and the service counts are Komposite's arithmetic from the register files.
-AI at Komposite News. Komposite uses AI tools to summarise filings, regulatory notices and company statements, to draft articles and to translate some Spanish-language pages. From November 2026 onward, no article goes up until a human editor has approved it.
